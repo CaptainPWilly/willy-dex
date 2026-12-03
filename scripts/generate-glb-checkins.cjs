@@ -30,6 +30,8 @@ if(mode==='segment'){
  videoEdit=glb.videoEdit;
 }
 
+// Top 25 and Cove features require recorded XP. Old tail rows may explicitly record unknown XP.
+const validXp=g=>(Number.isFinite(g.experience)&&g.experience>=0)||(g.experience===null&&g.rank>25&&g.name!=='The Pirate Cove');
 const check=(ok,message)=>{if(!ok)throw Error('Invalid GLB: '+message)};
 check(Number.isInteger(glb.season)&&glb.season>0,'season');
 check(Array.isArray(glb.snapshots)&&glb.snapshots.length>0,'snapshots');
@@ -37,7 +39,7 @@ for(let i=0;i<glb.snapshots.length;i++){
  const s=glb.snapshots[i];
  check(Array.isArray(s.guilds)&&s.guilds.length>=25,'incomplete snapshot '+i);
  const rows=s.guilds.slice().sort((a,b)=>a.rank-b.rank);
- check(rows.every((g,j)=>g&&g.rank===j+1&&typeof g.name==='string'&&g.name.length&&Number.isFinite(g.experience)&&g.experience>=0),'invalid ranks or XP in snapshot '+i);
+ check(rows.every((g,j)=>g&&g.rank===j+1&&typeof g.name==='string'&&g.name.length&&validXp(g)),'invalid ranks or XP in snapshot '+i);
  check(new Set(rows.map(g=>g.name)).size===rows.length,'duplicate guild in snapshot '+i);
  if(i&&s.capturedAt&&glb.snapshots[i-1].capturedAt)check(Date.parse(s.capturedAt)>=Date.parse(glb.snapshots[i-1].capturedAt),'time order');
 }
