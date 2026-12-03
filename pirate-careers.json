@@ -4,8 +4,8 @@
   "members": [
     {
       "name": "Don866",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-093",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -25,12 +25,13 @@
             }
           ]
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "SAWTOOTH",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-077",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -50,12 +51,13 @@
             }
           ]
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Sierra",
       "cardId": "willy-dex-078",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -64,12 +66,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "The Ghostwriter",
       "cardId": "willy-dex-075",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -78,12 +81,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "BOBBY Jon",
       "cardId": "willy-dex-069",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -92,12 +96,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Demon",
       "cardId": "willy-dex-070",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -106,12 +111,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Unspeakable Deep III",
       "cardId": "willy-dex-071",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -120,12 +126,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Scarlet",
       "cardId": "willy-dex-072",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -151,12 +158,13 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "ChezShork",
       "cardId": "willy-dex-073",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -165,12 +173,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "TurtleHermit",
       "cardId": "willy-dex-074",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -179,12 +188,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "JoyBoy",
       "cardId": "willy-dex-010",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -193,12 +203,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "elysecat",
       "cardId": "willy-dex-034",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -224,7 +235,8 @@
           "source": "SMMO guild removal notification batch supplied 2026-10-29",
           "identityAmbiguous": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "buckly",
@@ -278,7 +290,7 @@
     {
       "name": "brinymouse",
       "cardId": "willy-dex-043",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -304,7 +316,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "McMeat",
@@ -333,7 +346,7 @@
     {
       "name": "FrostGuard",
       "cardId": "willy-dex-040",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -342,12 +355,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "DARDMAN",
       "cardId": "willy-dex-021",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -356,12 +370,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "MooseJuice",
       "cardId": "willy-dex-041",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -370,7 +385,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Peater I Lord of the peas",
@@ -486,7 +502,7 @@
     {
       "name": "Toasty I Harbinger of Crumbs",
       "cardId": "willy-dex-027",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -512,7 +528,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Future investment",
@@ -664,7 +681,7 @@
     {
       "name": "Techliar",
       "cardId": "willy-dex-028",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -705,7 +722,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Pokemon go",
@@ -734,7 +752,7 @@
     {
       "name": "Scavis",
       "cardId": "willy-dex-036",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -743,7 +761,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Byrdman",
@@ -798,7 +817,7 @@
     {
       "name": "Gimbly",
       "cardId": "willy-dex-006",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -807,7 +826,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "XxMANZZxX",
@@ -1094,7 +1114,7 @@
     {
       "name": "Radiocative",
       "cardId": "willy-dex-025",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1103,7 +1123,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Bhharb",
@@ -1156,7 +1177,7 @@
     {
       "name": "g0jiraz",
       "cardId": "willy-dex-009",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -1165,7 +1186,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Properstorm1",
@@ -1194,7 +1216,7 @@
     {
       "name": "Cheeseburgers and milk",
       "cardId": "willy-dex-055",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1203,7 +1225,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Nergal",
@@ -1233,7 +1256,7 @@
     {
       "name": "EdanOakborn",
       "cardId": "willy-dex-062",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1242,7 +1265,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "H e a v e n l y Daemon",
@@ -1486,7 +1510,7 @@
     {
       "name": "Batonas",
       "cardId": "willy-dex-046",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1495,12 +1519,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Perompax",
       "cardId": "willy-dex-011",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1509,7 +1534,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "João Pereira",
@@ -1538,7 +1564,7 @@
     {
       "name": "saapas",
       "cardId": "willy-dex-057",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1547,7 +1573,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "xNohtEnufx",
@@ -1600,7 +1627,7 @@
     {
       "name": "EvilSanta",
       "cardId": "willy-dex-004",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -1609,7 +1636,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Norton",
@@ -1638,7 +1666,7 @@
     {
       "name": "LordCorwin",
       "cardId": "willy-dex-052",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -1647,7 +1675,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Sunraku",
@@ -1950,7 +1979,7 @@
     {
       "name": "KhanPrince",
       "cardId": "willy-dex-037",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -1959,7 +1988,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "DanK1r",
@@ -2036,7 +2066,7 @@
     {
       "name": "Sulfrum",
       "cardId": "willy-dex-008",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -2045,7 +2075,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "LajiGang",
@@ -2122,7 +2153,7 @@
     {
       "name": "Exor732",
       "cardId": "willy-dex-048",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -2131,7 +2162,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "DubzillaTIGK",
@@ -2839,7 +2871,7 @@
     {
       "name": "AsdAsd998",
       "cardId": "willy-dex-018",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -2848,12 +2880,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Rickey",
       "cardId": "willy-dex-035",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -2862,7 +2895,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "kripyKLAWN",
@@ -2891,7 +2925,7 @@
     {
       "name": "Zcatcool",
       "cardId": "willy-dex-030",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -2900,7 +2934,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Cutiest",
@@ -3073,7 +3108,7 @@
     {
       "name": "Tyxx113",
       "cardId": "willy-dex-017",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3082,12 +3117,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Master of the leaves",
       "cardId": "willy-dex-031",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3113,7 +3149,8 @@
           "source": "SMMO guild removal notification batch supplied 2026-10-29",
           "identityAmbiguous": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Liuxius",
@@ -3358,7 +3395,7 @@
     {
       "name": "Lilith",
       "cardId": "willy-dex-019",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -3367,7 +3404,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Teodor347",
@@ -3445,7 +3483,7 @@
     {
       "name": "Bullishgoose3",
       "cardId": "willy-dex-032",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3454,12 +3492,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "C H I M C K E N",
       "cardId": "willy-dex-014",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -3468,12 +3507,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Ameruu",
       "cardId": "willy-dex-033",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3482,12 +3522,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Roxyhoxy",
       "cardId": "willy-dex-022",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -3496,7 +3537,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "EmployeeHermes",
@@ -3525,7 +3567,7 @@
     {
       "name": "SocietyWithered",
       "cardId": "willy-dex-016",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3551,7 +3593,8 @@
           "source": "SMMO guild removal notification batch supplied 2026-10-29",
           "identityAmbiguous": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Zero Two",
@@ -3604,7 +3647,7 @@
     {
       "name": "Boink Pow Boom",
       "cardId": "willy-dex-020",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3613,12 +3656,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Mr cofee cup",
       "cardId": "willy-dex-012",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3627,7 +3671,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Markus",
@@ -3680,7 +3725,7 @@
     {
       "name": "Kazuma",
       "cardId": "willy-dex-050",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -3689,12 +3734,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "OtherEnergy",
       "cardId": "willy-dex-047",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -3703,7 +3749,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "One16thunder",
@@ -3858,7 +3905,7 @@
     {
       "name": "Sebulbatron",
       "cardId": "willy-dex-023",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -3867,7 +3914,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Thorn Willstrum",
@@ -4296,7 +4344,7 @@
     {
       "name": "Elleviathan",
       "cardId": "willy-dex-063",
-      "membershipStatus": "unknown",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -4305,12 +4353,13 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Roronoa Zoro",
       "cardId": "willy-dex-015",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -4319,7 +4368,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Wasteland",
@@ -4492,7 +4542,7 @@
     {
       "name": "Hannahbae",
       "cardId": "willy-dex-013",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -4501,7 +4551,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Spooky Meris",
@@ -5732,7 +5783,7 @@
     {
       "name": "Titant8",
       "cardId": "willy-dex-007",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -5741,7 +5792,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Conlie",
@@ -6106,7 +6158,7 @@
     {
       "name": "Tunchi I Celestial Alignment",
       "cardId": "willy-dex-061",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -6115,7 +6167,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Ejllael",
@@ -6696,7 +6749,7 @@
     {
       "name": "Mortician Of Graveyard Islands",
       "cardId": "willy-dex-026",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -6737,7 +6790,8 @@
           "source": "SMMO guild removal notification batch supplied 2026-10-29",
           "identityAmbiguous": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Knyesx",
@@ -7760,7 +7814,7 @@
     {
       "name": "junny",
       "cardId": "willy-dex-049",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -7769,7 +7823,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "thingmabob",
@@ -8077,7 +8132,7 @@
     {
       "name": "Arrogaddu",
       "cardId": "willy-dex-005",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -8103,7 +8158,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "PridefulPrinceV",
@@ -8923,8 +8979,8 @@
     },
     {
       "name": "Reckoning",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-085",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -8943,7 +8999,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Tunkluv",
@@ -9116,7 +9173,7 @@
     {
       "name": "The Ghost of Willys Bird",
       "cardId": "willy-dex-003",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -9125,7 +9182,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Bizzle21",
@@ -9442,7 +9500,7 @@
     {
       "name": "ThatsVeryCheese",
       "cardId": "willy-dex-002",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -9451,7 +9509,8 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Malsar the Frog Man",
@@ -12117,7 +12176,7 @@
     {
       "name": "RyderRocketship",
       "cardId": "willy-dex-038",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -12143,7 +12202,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Cmpred",
@@ -12172,7 +12232,7 @@
     {
       "name": "Luna I The crazy cannoneer",
       "cardId": "willy-dex-042",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -12191,12 +12251,13 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Catmaster81",
       "cardId": "willy-dex-029",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -12222,7 +12283,8 @@
           "source": "SMMO departure notices posted 2026-10-29",
           "sameAgeRepetition": false
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Blackhalo",
@@ -14435,7 +14497,7 @@
     {
       "name": "Captain P Willy",
       "cardId": "willy-dex-001",
-      "membershipStatus": "unknown",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -14444,11 +14506,12 @@
           "source": "SMMO join notification pasted 2026-10-29",
           "datePrecision": "relative-only"
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Beeeeezy",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": "2026-10-29",
@@ -14460,7 +14523,8 @@
           "source": "User-supplied SMMO guild join notification on 2026-10-29"
         }
       ],
-      "cardId": "willy-dex-076"
+      "cardId": "willy-dex-076",
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Mixitiy",
@@ -14850,8 +14914,8 @@
     },
     {
       "name": "MEGALOW",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-086",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -14862,12 +14926,13 @@
           "datePrecision": "relative-only",
           "sourceOrder": 1
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Ra I Cursed God of the Sun",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-081",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -14878,12 +14943,13 @@
           "datePrecision": "relative-only",
           "sourceOrder": 2
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "GOODLUCKGG",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-088",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -14894,7 +14960,8 @@
           "datePrecision": "relative-only",
           "sourceOrder": 3
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "CarbonX",
@@ -14924,8 +14991,8 @@
     },
     {
       "name": "FartHammer",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-079",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -14936,12 +15003,13 @@
           "datePrecision": "relative-only",
           "sourceOrder": 5
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Vladimir056",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-087",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -14952,12 +15020,13 @@
           "datePrecision": "relative-only",
           "sourceOrder": 6
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Dogdeath",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-080",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -14968,7 +15037,8 @@
           "datePrecision": "relative-only",
           "sourceOrder": 7
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Edschgar",
@@ -14998,8 +15068,8 @@
     },
     {
       "name": "Akumar",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-090",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -15010,12 +15080,13 @@
           "datePrecision": "relative-only",
           "sourceOrder": 9
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "Darkym",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-094",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -15026,12 +15097,13 @@
           "datePrecision": "relative-only",
           "sourceOrder": 10
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "CactusJ1912",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "cardId": "willy-dex-091",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -15042,7 +15114,8 @@
           "datePrecision": "relative-only",
           "sourceOrder": 11
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-03"
     },
     {
       "name": "unknown",
@@ -15070,6 +15143,104 @@
           "sourceOrder": 3
         }
       ]
+    },
+    {
+      "name": "Guffin The Astronaut",
+      "cardId": "willy-dex-095",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Lost soul",
+      "cardId": "willy-dex-096",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Rogue Prince",
+      "cardId": "willy-dex-097",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Watermellon",
+      "cardId": "willy-dex-098",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Vamp1r1zum",
+      "cardId": "willy-dex-082",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Alchenz",
+      "cardId": "willy-dex-089",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Plates",
+      "cardId": "willy-dex-099",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Kain",
+      "cardId": "willy-dex-100",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "RipAshura",
+      "cardId": "willy-dex-101",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Alastor121",
+      "cardId": "willy-dex-102",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Pinkpanther336",
+      "cardId": "willy-dex-103",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Zanarkan",
+      "cardId": "willy-dex-083",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Wind Peak",
+      "cardId": "willy-dex-092",
+      "membershipStatus": "former",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
+    },
+    {
+      "name": "Edward",
+      "cardId": "willy-dex-084",
+      "membershipStatus": "former",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-03"
     }
   ],
   "importMetadata": {
@@ -15129,5 +15300,11 @@
       "chronology": "Newest to oldest; sourceOrder 0–5 preserves exact pasted order.",
       "note": "Uralis and Ellef overlap the existing departure list; retained as observations, not asserted additional departures. Ellef has no age label in this batch."
     }
-  ]
+  ],
+  "rosterSnapshot": {
+    "source": "Complete SMMO roster supplied by Captain P Willy",
+    "observedOn": "2026-12-03",
+    "activeCount": 55,
+    "note": "Membership verified at capture. No exact join or departure dates inferred."
+  }
 }

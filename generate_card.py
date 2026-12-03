@@ -9,7 +9,7 @@ def esc(v): return html.escape(str(v),quote=True)
 def publish(path):
     d=json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     number=str(d["number"]).zfill(3)
-    if not re.fullmatch(r"\d{3}",number) or not 1<=int(number)<=100: raise ValueError("Card number must be 001–100")
+    if not re.fullmatch(r"\d{3}",number) or not 1<=int(number)<=103: raise ValueError("Card number must be 001–103")
     logo=ROOT/"assets"/"willy-corp.jpeg"
     if logo.exists():
         b64=base64.b64encode(logo.read_bytes()).decode("ascii")

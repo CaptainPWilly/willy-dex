@@ -158,7 +158,9 @@ test('top three recruits are selected by actual recorded levels',async()=>{
 });
 test('role-level threshold reads comma-formatted numbers correctly',async()=>{
   const r=await ask('How many officers over 10,000 levels?');
-  assert.match(r.answer,/5 recorded Cove Officers over 10,000 levels/);
+  const officers=fixture('cards.json').filter(c=>c.guild==='ARG'&&c.roles?.includes('Officer')&&Number(c.level)>10000);
+  assert.ok(officers.length>0);
+  assert.ok(r.answer.includes(officers.length+' recorded Cove Officers over 10,000 levels'));
   assert.doesNotMatch(r.answer,/JoyBoy/);
 });
 test('no retrospective level ranking without role-at-date evidence',async()=>{
