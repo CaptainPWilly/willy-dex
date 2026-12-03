@@ -1,7 +1,43 @@
 {
   "schema": 1,
-  "latest": "s15-seg-2026-11-04T14-30-00-08-00-99f36578a5d5-acb0ded9",
+  "latest": "s15-seg-2026-12-03T11-38-36938-08-00-16adddc5b380-2e5f0ab0",
   "editions": [
+    {
+      "id": "s15-seg-2026-12-03T11-38-36938-08-00-16adddc5b380-2e5f0ab0",
+      "season": 15,
+      "mode": "segment",
+      "firstCapturedAt": "2026-10-30T16:45:00-07:00",
+      "capturedAt": "2026-12-03T11:38:36.938-08:00",
+      "baselineCapturedAt": "2026-10-30T16:45:00-07:00",
+      "rangeFrom": "2026-10-31T14:15:00-07:00",
+      "rangeTo": "2026-12-03T11:38:36.938-08:00",
+      "newCaptures": 12,
+      "sourceSnapshots": 18,
+      "firstDate": "2026-10-30",
+      "date": "2026-12-03",
+      "snapshots": 12,
+      "guilds": 50,
+      "leader": "Umbral",
+      "leaderXp": 97624098,
+      "cove": {
+        "rank": 21,
+        "experience": 2991573
+      },
+      "contentHash": "16adddc5b3802dddf16bec5d47999a775f7819e54124c403ec78e523ea1161e4",
+      "sourceCommit": "667a81be8662664e46444a3545b607b42c91f6e7",
+      "generatedAt": "2026-12-03T19:40:50.303Z",
+      "page": "editions/s15-seg-2026-12-03T11-38-36938-08-00-16adddc5b380-2e5f0ab0/index.html",
+      "data": "editions/s15-seg-2026-12-03T11-38-36938-08-00-16adddc5b380-2e5f0ab0/data.json",
+      "video": "https://github.com/CaptainPWilly/willy-dex/releases/download/s15-seg-2026-12-03T11-38-36938-08-00-16adddc5b380-2e5f0ab0/s15-seg-2026-12-03T11-38-36938-08-00-16adddc5b380-2e5f0ab0-HQ-1080p60.mp4",
+      "videoQuality": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60,
+        "codec": "H.264",
+        "audio": "AAC",
+        "version": "HQ"
+      }
+    },
     {
       "id": "s15-seg-2026-11-04T14-30-00-08-00-99f36578a5d5-acb0ded9",
       "season": 15,
