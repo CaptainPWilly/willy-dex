@@ -1,0 +1,15 @@
+:root{color-scheme:dark;--paper:#f3dfbd;--muted:#ccb79a;--gold:#edbd80;--line:#553b29;--panel:#211913}
+*{box-sizing:border-box}body{margin:0;background:#100d0b;color:var(--paper);font:15px/1.5 system-ui,sans-serif}
+.cove-board{max-width:880px;margin:auto;padding:clamp(23px,5vw,48px) clamp(12px,4vw,36px) 56px}
+h1,h2,p{margin:0}h1{font:700 clamp(2.28rem,7vw,4rem)/1.02 Georgia,serif;letter-spacing:-.04em}.kicker{color:var(--gold);text-transform:uppercase;font-size:.73rem;font-weight:800;letter-spacing:.14em;margin-bottom:.45rem}
+.filters{display:grid;gap:.65rem;margin:1.35rem 0 1rem}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;max-width:480px}
+.choices button{min-height:44px;border:1px solid var(--line);border-radius:7px;background:#1f1711;color:var(--paper);font:700 .88rem/1.1 system-ui,sans-serif;padding:8px 4px;cursor:pointer}
+.choices button[aria-pressed=true]{color:#23180f;background:var(--gold);border-color:var(--gold)}
+.periods button[aria-pressed=true]{color:var(--gold);background:#332418;border-color:var(--gold)}.choices button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.panel h2{font-size:1.08rem;padding:14px 14px 3px}.status{color:var(--muted);font-size:.86rem;padding:4px 14px 14px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}thead{background:#18120e;color:#dbbe9a;text-transform:uppercase;font-size:.7rem;letter-spacing:.06em}
+td,th{padding:9px clamp(6px,2vw,14px);border-top:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+td:first-child,th:first-child{width:3.5rem}td:first-child{color:var(--gold)}td:last-child,th:last-child{width:clamp(5.8rem,30%,11rem);text-align:right;font-variant-numeric:tabular-nums}
+td:last-child{font-weight:800}tr:first-child td{background:#302217}.tag{color:var(--muted);font-size:.75rem;margin-right:.35rem}footer{margin-top:1rem;font-size:.86rem}footer a{color:var(--gold)}
+[hidden]{display:none!important}

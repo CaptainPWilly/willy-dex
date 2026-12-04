@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<title>Cove Leaderboards | Willy Dex</title>
+<link rel="stylesheet" href="app-shell.css?v=2">
+<link rel="stylesheet" href="leaderboards.css">
+<script src="app-shell.js?v=6" defer></script>
+<script src="leaderboards.js" defer></script>
+</head>
+<body>
+<div id="wc-app-mount"></div>
+<main class="cove-board">
+<header>
+<p class="kicker">The Pirate Cove · Intelligence</p>
+<h1>Cove Leaderboards</h1>
+</header>
+<div class="filters" aria-label="Leaderboard settings">
+<div class="choices" role="group" aria-label="Stat">
+<button data-stat="npc" aria-pressed="false">NPC Kills</button>
+<button data-stat="player" aria-pressed="true">Player Kills</button>
+<button data-stat="steps" aria-pressed="false">Steps</button>
+</div>
+<div class="choices periods" role="group" aria-label="Period">
+<button data-period="weekly" aria-pressed="false">Weekly</button>
+<button data-period="monthly" aria-pressed="false">Monthly</button>
+<button data-period="all" aria-pressed="true">All-Time</button>
+</div>
+</div>
+<section class="panel" aria-labelledby="board-title">
+<h2 id="board-title">Player Kills · All-Time</h2>
+<p class="status" id="board-status" role="status">Loading leaderboard…</p>
+<table id="board-table" hidden><thead><tr><th scope="col">Rank</th><th scope="col">Pirate</th><th scope="col" id="score-label">Kills</th></tr></thead><tbody id="board-rows"></tbody></table>
+</section>
+<footer><a href="pvp.html">Previous PvP archive ↗</a></footer>
+<noscript>Enable JavaScript to view standings.</noscript>
+</main>
+</body>
+</html>
