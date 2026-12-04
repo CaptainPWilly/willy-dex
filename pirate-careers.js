@@ -9,7 +9,7 @@ const REFERENCE_DATE='2026-10-29';
 const REFERENCE_MS=Date.parse(REFERENCE_DATE+'T12:00:00Z');
 const noData='<div class="empty">No matching records. Adjust the search or filters.</div>';
 const tone={joined:'join',left:'left',removed:'removed'};
-let pirates=[],allEvents=[],cardMap=new Map(),nameCards=new Map(),selected=null,priorFocus=null,registryLimit=50,eventLimit=40,alertTimer=0;
+let pirates=[],allEvents=[],archiveLatest=null,cardMap=new Map(),nameCards=new Map(),selected=null,priorFocus=null,registryLimit=50,eventLimit=40,alertTimer=0;
 let state={query:'',filter:'all',sort:'joinOldest',pageSize:50,eventQuery:'',eventType:'all',eventPeriod:'all',eventSort:'newest'};
 
 function dayOnly(str){
@@ -149,7 +149,7 @@ function stats(){
   ['Recorded dates',reliable,'Day known; most reports approximate']
  ];
  $('stats').innerHTML=values.map(([label,value,detail])=>'<article class="stat"><span class="small">'+escape(label)+'</span><strong>'+fmt(value)+'</strong><span class="detail">'+escape(detail)+'</span></article>').join('');
- $('archiveLabel').textContent=fmt(allEvents.length)+' notifications · Latest update Nov 11, 2026';
+ $('archiveLabel').textContent=fmt(allEvents.length)+' notifications'+(archiveLatest?' · Latest update '+dateLabel(archiveLatest):'');
  $('evidenceCount').textContent=fmt(allEvents.length-reliable)+' relative-age reports';
  const total=allEvents.length||1;
  $('donutTotal').textContent=fmt(allEvents.length);
@@ -181,7 +181,7 @@ function stats(){
 function hydrate(){
  for(const [i,p] of pirates.entries()){p._archiveIndex=i;p._events=eventsFor(p)}
  allEvents=pirates.flatMap(p=>p._events);
- for(const [i,e] of allEvents.entries())e.archiveSequence=i;
+ for(const [i,e] of allEvents.entries()){e.archiveSequence=i;const reported=dayOnly(e.reportedOn);if(reported&&(!archiveLatest||reported>archiveLatest))archiveLatest=reported;}
  stats();renderRegistry();renderLedger();openFromHash();
 }
 function matchRegistry(p){
