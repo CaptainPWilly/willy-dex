@@ -27,7 +27,7 @@
 .flip-back{transform:rotateY(180deg) translateZ(1px)}
 .flip-face::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,transparent 27%,#ffebc51f 48%,transparent 68%);opacity:0;transform:translateX(-70%);transition:transform .72s ease,opacity .3s ease}
 .overlay.flipping .flip-face::after{opacity:.8;transform:translateX(70%)}
-.overlay-actions{flex-wrap:wrap;max-width:100%}
+.overlay-actions{flex-wrap:wrap;max-width:100%}.guild-bank-history a{color:#ffe1aa;text-decoration:underline}.guild-bank-history a:focus-visible{outline:2px solid #ffe1aa}
 .overlay-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #9f783c;border-radius:9px;background:#281f1b;color:#ffe3ac;text-decoration:none;font-weight:700}.overlay-actions a:focus-visible{outline:2px solid #f8d384;outline-offset:2px}
 .overlay-actions button{transition:background .16s ease,transform .16s ease}
 .overlay-actions button:active{transform:scale(.96)}
@@ -133,7 +133,7 @@
 .collectible-back .back-history-entry:last-child{border-bottom:0;padding-bottom:2px}
 .collectible-back .back-history-index{display:block;font-size:clamp(8px,1.8vw,10px);font-weight:700;letter-spacing:.05em;color:#bba18a}
 .collectible-back .back-history-entry small{display:block;margin-top:2px;font-size:clamp(8px,2vw,11px);color:#c4ad8b;line-height:1.3}
-.collectible-back .guild-leave-history{border-color:#885a46}.collectible-back .guild-leave-history .back-record-label{color:#e6ad91}.collectible-back .guild-leave-history .back-history-index{color:#d49e84}.collectible-back .back-scroll{scrollbar-gutter:stable} .collectible-back .guild-removal-history{border-color:#935b45}.collectible-back .guild-removal-history .back-record-label{color:#eda987}.collectible-back .guild-removal-history .back-history-index{color:#c5967c} </style><link rel="stylesheet" href="app-shell.css?v=2"><script src="app-shell.js?v=2" defer></script></head><body><div id="wc-app-mount"></div>
+.collectible-back .guild-leave-history{border-color:#885a46}.collectible-back .guild-leave-history .back-record-label{color:#e6ad91}.collectible-back .guild-leave-history .back-history-index{color:#d49e84}.collectible-back .back-scroll{scrollbar-gutter:stable} .collectible-back .guild-removal-history{border-color:#935b45}.collectible-back .guild-removal-history .back-record-label{color:#eda987}.collectible-back .guild-removal-history .back-history-index{color:#c5967c} </style><link rel="stylesheet" href="app-shell.css?v=2"><script src="app-shell.js?v=3" defer></script></head><body><div id="wc-app-mount"></div>
 <header class="wc-header"><h1>Card Collection</h1></header>
 <section class="wc-console" aria-label="Card search, sorting and filtering">
   <div class="wc-main-row"><div class="wc-search"><label for="search">SEARCH</label><div class="bar"><input id="search" type="search" placeholder="Name, alias, #card, or role…" aria-label="Search cards"><span id="count" aria-live="polite">Loading cards…</span></div></div>
@@ -241,6 +241,29 @@ function withCareer(c){
  }
  return copy;
 }
+let bankLoad=null,bankTotals=new Map(),bankDate='';
+function loadBankCards(){
+ if(bankLoad)return bankLoad;
+ bankLoad=fetch('guild-bank.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Bank data unavailable');return r.json();})
+  .then(d=>{
+   if(!Array.isArray(d.deposits))throw Error('Invalid bank data');
+   const totals=new Map();
+   for(const r of d.deposits){
+    if(r.identityAmbiguous||!r.cardId||!Number.isSafeInteger(r.gold)||r.gold<=0)continue;
+    const k=r.cardId+'|'+careerName(r.member), data=totals.get(k)||{gold:0,count:0};
+    data.gold+=r.gold;data.count++;totals.set(k,data);
+   }
+   bankDate=willyDateOnly(d.capturedOn);bankTotals=totals;return true;
+  }).catch(()=>{bankLoad=null;return false;});
+ return bankLoad;
+}
+function guildBankRows(c){
+ const t=bankTotals.get(c.card_id+'|'+careerName(c.name));
+ if(!t)return '';
+ const count=t.count.toLocaleString('en-US')+(t.count===1?' deposit':' deposits');
+ return '<div class="back-record guild-bank-history"><div class="back-record-label">GUILD BANK · RECORDED DEPOSITS</div><strong>'+t.gold.toLocaleString('en-US')+
+  ' gold</strong><small>'+count+' in the archived feed'+(bankDate?' · '+safe(bankDate):'')+'</small><small><a href="guild-bank.html?member='+encodeURIComponent(c.name)+'">View deposit log</a></small></div>';
+}
 function guildJoinRows(c){
  const entries=Array.isArray(c.guild_join_history)?c.guild_join_history:[];
  if(!entries.length)return '';
@@ -288,7 +311,7 @@ function backContent(c){
  const guild=guildJoinRows(c);
  const departures=guildDepartureRows(c);
  const removals=guildRemovalRows(c);
- const content=[lore&&lore!=='???'?'<p class="back-bio">'+safe(lore)+'</p>':'',smmoBlock,guild,departures,removals].filter(Boolean).join('');
+ const content=[lore&&lore!=='???'?'<p class="back-bio">'+safe(lore)+'</p>':'',smmoBlock,guildBankRows(c),guild,departures,removals].filter(Boolean).join('');
  return '<article class="collectible collectible-back"><div class="back-logo"><img src="assets/willy-corp-logo-vector.svg?v=1" alt="Willy Corp logo"></div>'+(content?'<div class="back-details"><div class="back-title">'+safe(c.name)+'</div><div class="back-scroll">'+content+'</div></div>':'')+'</article>';
 }
 function content(c){return frontContent(c)}
@@ -324,7 +347,14 @@ function step(n){if(!filtered.length)return;spinTo(Math.round(target??position)+
 function flipOpenCard(){const flipped=overlay.classList.toggle('flipped');const button=document.getElementById('flip-card');if(button)button.textContent=flipped?'↻ Show Front':'↻ Flip Card';button?.setAttribute('aria-pressed',String(flipped));overlay.classList.add('flipping')}
 let cardTrigger=null;
 function open(c){if(!overlay.classList.contains('open'))cardTrigger=document.activeElement;overlay.dataset.card=c.number;overlay.classList.remove('flipped','flipping');overlay.innerHTML='<div class="overlay-card"><div class="flip-inner"><div class="flip-face flip-front">'+frontContent(c)+'</div><div class="flip-face flip-back">'+backContent(c)+'</div></div></div><div class="overlay-actions"><button type="button" id="flip-card" aria-pressed="false">↻ Flip Card</button><button type="button" id="download-card">↓ Download PNG</button><a href="'+safe(careerHref(c))+'">Pirate Career</a><button type="button" id="close-card">Close</button></div><div class="overlay-status" id="download-status" role="status" aria-live="polite"></div>';overlay.classList.add('open');overlay.focus();document.getElementById('close-card').onclick=close;document.getElementById('flip-card').onclick=flipOpenCard;document.querySelector('.overlay-card').addEventListener('click',e=>{if(!e.target.closest('.back-scroll, .history-scroll, .level-history'))flipOpenCard()});document.getElementById('download-card').onclick=()=>window.willyDexDownload(withCareer(c),overlay.classList.contains('flipped')?'back':'front');wireHistory(overlay,c);
- if(!careerCards.size)loadCareerCards().then(ok=>{if(ok&&overlay.classList.contains('open')&&overlay.dataset.card===c.number){const back=overlay.querySelector('.flip-back'),scroll=back.querySelector('.back-scroll')?.scrollTop||0;back.innerHTML=backContent(c);const panel=back.querySelector('.back-scroll');if(panel)panel.scrollTop=scroll;}});
+ const refreshBack=ok=>{if(!ok||!overlay.classList.contains('open')||overlay.dataset.card!==c.number)return;
+  const back=overlay.querySelector('.flip-back'),scroll=back.querySelector('.back-scroll')?.scrollTop||0;
+  const focused=back.contains(document.activeElement)?document.activeElement.getAttribute('href'):null;
+  back.innerHTML=backContent(c);const panel=back.querySelector('.back-scroll');if(panel)panel.scrollTop=scroll;
+  if(focused)[...back.querySelectorAll('a')].find(a=>a.getAttribute('href')===focused)?.focus({preventScroll:true});
+ };
+ if(!careerCards.size)loadCareerCards().then(refreshBack);
+ if(!bankTotals.size)loadBankCards().then(refreshBack);
 }
 
 function close(){if(!overlay.classList.contains('open'))return;const url=new URL(location.href);if(url.searchParams.has('card')){url.searchParams.delete('card');history.replaceState(null,'',url);}overlay.classList.remove('open','flipped','flipping');const trigger=cardTrigger;cardTrigger=null;if(trigger?.isConnected&&trigger!==document.body)trigger.focus({preventScroll:true});}

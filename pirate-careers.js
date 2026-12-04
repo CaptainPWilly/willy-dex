@@ -113,6 +113,41 @@ function joinSort(a,b,oldestFirst){
   (oldestFirst?-sourceTie(ae,be):sourceTie(ae,be))||a.name.localeCompare(b.name);
 }
 
+const MS_DAY=86400000;
+const careerModes=new Set(['careerLongest','careerShortest','careerCurrent','careerCurrentShortest']);
+const currentCareer=()=>state.sort==='careerCurrent'||state.sort==='careerCurrentShortest';
+function recordedPoint(e){
+ const recorded=dayOnly(e.day);
+ if(recorded)return {ms:Date.parse(recorded+'T12:00:00Z'),approximate:String(e.precision).includes('estimated')};
+ const days=ageDays(e.ageText);
+ if(!Number.isFinite(days))return null;
+ return {ms:Date.parse((dayOnly(e.reportedOn)||REFERENCE_DATE)+'T12:00:00Z')-days*MS_DAY,approximate:true};
+}
+function careerSpan(p){
+ if(p.identityAmbiguous)return null;
+ const byTime=(a,b)=>a.ms-b.ms;
+ const joins=p._events.filter(e=>e.kind==='joined'&&!e.identityAmbiguous).map(recordedPoint).filter(Boolean).sort(byTime);
+ if(!joins.length)return null;
+ const first=joins[0],lastJoin=joins.at(-1);
+ let end;
+ if(status(p)==='current'){
+  const asOf=dayOnly(p.membershipVerifiedOn);
+  if(!asOf)return null;
+  end={ms:Date.parse(asOf+'T12:00:00Z'),approximate:false};
+ }else{
+  end=p._events.filter(e=>e.kind!=='joined'&&!e.identityAmbiguous).map(recordedPoint).filter(Boolean).sort(byTime).at(-1);
+ }
+ if(!end||end.ms<lastJoin.ms)return null;
+ return {days:(end.ms-first.ms)/MS_DAY,approximate:first.approximate||end.approximate,current:status(p)==='current'};
+}
+function spanLabel(span){
+ if(!span)return 'Not enough records';
+ const d=Math.floor(span.days);
+ if(d<1)return span.approximate?'Same reported period':'Same day';
+ const value=d>=365?[Math.floor(d/365),'yr']:d>=60?[Math.floor(d/30),'mo']:[d,d===1?'day':'days'];
+ return (span.approximate||d>=60?'≈ ':'')+value[0]+' '+value[1];
+}
+
 
 function bucket(e){
  const unit=String(e.ageText||'').match(/(\d+)\s+(year|month|week|day|hour|minute)s?\b/i);
@@ -179,7 +214,7 @@ function stats(){
  $('insights').innerHTML=insights.map(x=>'<button class="insight" type="button" data-open="'+encodeURIComponent(x.name)+'"><span>'+x.title+'</span><strong>'+escape(x.name)+'</strong><small>'+escape(x.description)+'</small></button>').join('');
 }
 function hydrate(){
- for(const [i,p] of pirates.entries()){p._archiveIndex=i;p._events=eventsFor(p)}
+ for(const [i,p] of pirates.entries()){p._archiveIndex=i;p._events=eventsFor(p);p._career=careerSpan(p)}
  allEvents=pirates.flatMap(p=>p._events);
  for(const [i,e] of allEvents.entries()){e.archiveSequence=i;const reported=dayOnly(e.reportedOn);if(reported&&(!archiveLatest||reported>archiveLatest))archiveLatest=reported;}
  stats();renderRegistry();renderLedger();openFromHash();
@@ -188,6 +223,7 @@ function matchRegistry(p){
  const card=cardFor(p),q=state.query;
  const terms=[p.name,card?.number||'',...(card?.aliases||[]),card?.type||''].join(' ').toLocaleLowerCase();
  if(q&&!norm(terms).includes(q))return false;
+ if(currentCareer())return status(p)==='current';
  const c=counts(p),f=state.filter;
  return f==='all'||(f==='carded'&&!!card)||(f==='active'&&status(p)==='current')||(f==='unknown'&&status(p)==='unknown')||
   (f==='joins'&&c.joined>0)||(f==='noJoin'&&c.joined===0)||(f==='left'&&c.left>0)||(f==='removed'&&c.removed>0)||
@@ -195,6 +231,10 @@ function matchRegistry(p){
 }
 function compareRegistry(a,b){
  const sa=counts(a),sb=counts(b),sort=state.sort;
+ if(careerModes.has(sort)){
+  const av=a._career,bv=b._career;if(!av&&!bv)return a.name.localeCompare(b.name);if(!av)return 1;if(!bv)return -1;
+  return (sort==='careerShortest'||sort==='careerCurrentShortest'?av.days-bv.days:bv.days-av.days)||a.name.localeCompare(b.name);
+ }
  if(sort==='joinOldest')return joinSort(a,b,true);
  if(sort==='joinNewest')return joinSort(a,b,false);
  if(sort==='lastJoined'){
@@ -213,31 +253,39 @@ function compareRegistry(a,b){
 }
 function registryRow(p,i){
  const countsFor=counts(p),card=cardFor(p),first=firstRecordedJoin(p),last=lastRecordedJoin(p),encoded=encodeURIComponent(p.name);
- const main=first?eventDate(first):'No join on record';
+ const isCareer=careerModes.has(state.sort),span=p._career;
+ const main=isCareer?spanLabel(span):first?eventDate(first):'No join on record';
+ const basis=isCareer?(span?(span.current?'Through roster check':'Through last recorded exit'):'Missing a usable start or end'):(first?'Source reported · '+(first.ageText?'relative age':'day recorded'):'No guild join captured');
  const recent=last?eventDate(last):'—';
  
  return '<button class="roster-entry" type="button" data-open="'+encoded+'" title="Open complete career for '+escape(p.name)+'">'+
   '<span class="roster-person"><span class="roster-rank">'+(i+1)+'</span><span class="roster-person-details"><span class="roster-person-name">'+escape(p.name)+'</span><span class="roster-sub">'+
   (card?'WILLY DEX #'+escape(card.number):'Historical name')+(p.identityAmbiguous?' · identities uncertain':'')+'</span></span></span>'+
-  '<span class="roster-date '+(first?'':'unknown')+'"><span>'+escape(main)+'</span><small>'+(first?'Source reported · '+escape(first.ageText?'relative age':'day recorded'):'No guild join captured')+'</small></span>'+
+  '<span class="roster-date '+((isCareer?span:first)?'':'unknown')+'"><span>'+escape(main)+'</span><small>'+escape(basis)+'</small></span>'+
   '<span class="roster-date roster-last '+(last?'':'unknown')+'">'+escape(recent)+(last?'<small>Last join notice</small>':'')+'</span>'+
   '<span class="roster-numbers" aria-label="'+countsFor.joined+' joins, '+countsFor.left+' left, '+countsFor.removed+' removals"><span class="roster-number">'+countsFor.joined+'</span><span class="roster-number leave">'+countsFor.left+'</span><span class="roster-number remove">'+countsFor.removed+'</span></span>'+
   '<span class="roster-detail">View profile ›</span></button>';
 }
 function renderRegistry(){
  const matches=pirates.filter(matchRegistry).sort(compareRegistry),shown=matches.slice(0,registryLimit);
- const sortLabels={joinOldest:'Oldest recorded joins first',joinNewest:'Newest recorded guild joins first',lastJoined:'Most recent joins first',recent:'Latest event first',oldest:'Oldest recorded event first',name:'Pirates A–Z',nameDesc:'Pirates Z–A',events:'Most notices first',joins:'Most join notices first',exits:'Most exit notices first'};
+ const sortLabels={careerLongest:'Longest recorded careers',careerShortest:'Shortest recorded careers',careerCurrent:'Longest careers among current members',careerCurrentShortest:'Shortest careers among current members',joinOldest:'Oldest recorded joins first',joinNewest:'Newest recorded guild joins first',lastJoined:'Most recent joins first',recent:'Latest event first',oldest:'Oldest recorded event first',name:'Pirates A–Z',nameDesc:'Pirates Z–A',events:'Most notices first',joins:'Most join notices first',exits:'Most exit notices first'};
  $('rosterOrderTitle').textContent=sortLabels[state.sort]||'Recorded guild joins';
+ const career=careerModes.has(state.sort),current=currentCareer();
+ $('rosterPrimaryHeading').textContent=career?'Recorded career span':'First recorded guild join';
+ $('rosterOrderHelp').textContent=career?'Spans use recorded notices and the latest confirmed roster date, not continuous service. Unknown spans are last.':'Reported guild joins, not account dates. Unknowns appear last.';
+ $('rosterEvidence').textContent=archiveLatest?'Notices updated '+dateLabel(archiveLatest):'Source-reported ages';
+ $('filter').value=current?'active':state.filter;
+ $('filter').disabled=current;
  $('registryCount').textContent=fmt(matches.length)+' matching pirates';
  $('registryShowing').textContent='Showing '+fmt(shown.length)+' of '+fmt(matches.length);
  $('registryList').innerHTML=shown.length?shown.map((p,i)=>registryRow(p,i)).join(''):noData;
  for(const sortButton of document.querySelectorAll('[data-roster-sort]')){
   const key=sortButton.dataset.rosterSort;
-  sortButton.dataset.active=String(state.sort===key||(key==='joinOldest'&&state.sort==='joinNewest'));
+  sortButton.dataset.active=String(state.sort===key||(key==='joinOldest'&&(state.sort==='joinNewest'||career)));
  }
  $('registryMore').hidden=shown.length>=matches.length;
  $('registryMore').textContent='Show more pirates · '+fmt(matches.length-shown.length)+' remaining';
- for(const b of $('quickFilters').querySelectorAll('[data-quick]'))b.setAttribute('aria-pressed',String(b.dataset.quick===state.filter));
+ for(const b of $('quickFilters').querySelectorAll('[data-quick]')){b.disabled=current;b.setAttribute('aria-pressed',String(!current&&b.dataset.quick===state.filter));}
 }
 function eventPeriodMatch(e){
  if(state.eventPeriod==='all')return true;
@@ -331,6 +379,10 @@ function wire(){
  document.addEventListener('click',e=>{
   const heading=e.target.closest('[data-roster-sort]');if(!heading)return;
   const key=heading.dataset.rosterSort;
+  if(key==='joinOldest'&&careerModes.has(state.sort)){
+   state.sort=({careerLongest:'careerShortest',careerShortest:'careerLongest',careerCurrent:'careerCurrentShortest',careerCurrentShortest:'careerCurrent'})[state.sort];
+   $('sort').value=state.sort;registryLimit=state.pageSize;renderRegistry();return;
+  }
   state.sort=key==='joinOldest'&&state.sort==='joinOldest'?'joinNewest':key==='name'&&state.sort==='name'?'nameDesc':key;
   $('sort').value=state.sort;registryLimit=state.pageSize;renderRegistry();
  });

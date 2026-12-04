@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<meta name="description" content="The Pirate Cove’s recorded guild bank deposits, with contributor totals and the original deposit ledger.">
+<title>Guild Bank | Willy Dex</title>
+<link rel="stylesheet" href="app-shell.css?v=2">
+<script src="app-shell.js?v=3" defer></script>
+<script src="guild-bank.js?v=1" defer></script>
+<style>
+:root{color-scheme:dark;--ink:#f3dfbd;--muted:#bca58a;--gold:#e5b678;--line:#59422d;--panel:#211913}
+*{box-sizing:border-box}
+body{margin:0;background:#100d0b;color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:970px;margin:auto;padding:26px clamp(14px,4vw,38px) 45px}
+a{color:var(--gold)}
+h1,h2,p{margin:0}
+h1{font:700 clamp(2.45rem,8vw,4rem)/1.08 Georgia,serif;letter-spacing:-.04em}
+h2{font:700 1.45rem/1.2 Georgia,serif}
+.kicker{color:var(--gold);font-size:.73rem;text-transform:uppercase;font-weight:850;letter-spacing:.16em}
+.muted{color:var(--muted)} .intro{margin:9px 0 17px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 20px}
+.stat,.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px}
+.stat{padding:11px clamp(8px,2vw,15px);overflow-wrap:anywhere}
+.stat b,.stat span{display:block}.stat b{font:700 clamp(1.12rem,3.7vw,1.8rem)/1.18 Georgia,serif;font-variant-numeric:tabular-nums;color:#f9d8a2}.stat span{font-size:.76rem;color:var(--muted);margin-top:4px}
+.panel{overflow:hidden}
+.toolbar{display:grid;gap:9px;padding:13px;border-bottom:1px solid var(--line)}
+.toolbar input,button{font:inherit;color:inherit}
+.toolbar input{width:100%;min-height:44px;padding:10px 12px;background:#140f0c;border:1px solid var(--line);border-radius:8px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap}
+button{min-height:43px;padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:#201711;cursor:pointer}
+button[aria-pressed=true]{background:#3b291b;border-color:#a77a49;color:#ffdbab}
+button:hover,a:hover{color:#fff2d8}
+:focus-visible{outline:2px solid #e5b678;outline-offset:2px}
+.result-label{min-height:1.4em}
+.list{display:grid;margin:0;padding:0;list-style:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px;padding:9px 13px;border-bottom:1px solid #483523}
+.row:last-child{border-bottom:0}.row p{overflow-wrap:anywhere}
+.name{font-weight:750}.amount{font-variant-numeric:tabular-nums;color:#f8d8aa;text-align:right;white-space:nowrap;font-weight:800}
+.detail{color:var(--muted);font-size:.78rem}.links{display:flex;flex-wrap:wrap;gap:4px 11px}.links a,.links button{font-size:.78rem}
+.links button{min-height:32px;padding:0;border:0;background:transparent;color:var(--gold);text-decoration:underline}
+.empty{display:block;padding:18px;color:var(--muted)}.more{display:block;margin:12px auto}
+[hidden]{display:none!important}
+</style></head><body><div id="wc-app-mount"></div>
+<main>
+<p class="kicker">The Pirate Cove</p><h1>Guild Bank</h1>
+<p class="muted intro">Recorded deposits only. Not the current balance or a complete lifetime total.</p>
+<div class="stats" aria-label="Recorded deposits summary">
+ <div class="stat"><b id="gold-total">—</b><span>Gold deposited</span></div>
+ <div class="stat"><b id="entry-total">—</b><span>Deposits</span></div>
+ <div class="stat"><b id="name-total">—</b><span>Displayed names</span></div>
+</div>
+<section class="panel" aria-label="Guild bank records">
+<div class="toolbar">
+ <div class="tabs" role="group" aria-label="Bank view"><button type="button" id="totals-tab" aria-pressed="true">Contributors</button><button type="button" id="deposits-tab" aria-pressed="false">Deposit log</button></div>
+ <input type="search" id="bank-search" placeholder="Find a name" aria-label="Find a contributor">
+ <p id="results" class="detail result-label" aria-live="polite">Loading the deposit archive…</p>
+ <p id="capture" class="detail"></p>
+</div>
+<ul id="bank-list" class="list"></ul><button type="button" class="more" id="bank-more" hidden>Show more</button>
+</section>
+</main></body></html>

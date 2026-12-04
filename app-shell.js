@@ -7,7 +7,8 @@
   var groups = [
     {id:'personnel',title:'Personnel',pages:[
       {id:'cards',title:'Cards',url:'index.html'},
-      {id:'careers',title:'Pirate Careers',url:'pirate-careers.html'}
+      {id:'careers',title:'Pirate Careers',url:'pirate-careers.html'},
+      {id:'bank',title:'Guild Bank',url:'guild-bank.html'}
     ]},
     {id:'intelligence',title:'Intelligence',pages:[
       {id:'wars',title:'War Intel',url:'wars.html'},
