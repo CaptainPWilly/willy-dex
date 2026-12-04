@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<title>PvP Leaderboard | Willy Dex</title>
+<link rel="stylesheet" href="app-shell.css?v=2">
+<script src="app-shell.js?v=5" defer></script>
+<style>
+:root{color-scheme:dark;--paper:#f3dfbd;--muted:#c1aa8d;--gold:#edbd80;--line:#60462e;--panel:#211913}
+*{box-sizing:border-box}body{margin:0;background:#100d0b;color:var(--paper);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:920px;margin:auto;padding:32px clamp(14px,4vw,38px) 56px}h1,p{margin:0}h1{font:700 clamp(2.25rem,8vw,4.3rem)/1.04 Georgia,serif;letter-spacing:-.042em}.kicker{margin-bottom:5px;color:var(--gold);font-size:.73rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.intro{margin:9px 0 20px;color:var(--muted)}.panel{border:1px solid var(--line);border-radius:13px;background:var(--panel);overflow:hidden}.toolbar{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 14px;border-bottom:1px solid var(--line)}.toolbar label{display:grid;gap:4px;max-width:100%;font-size:.78rem;color:var(--muted)}select{min-height:44px;max-width:100%;font:inherit;color:var(--paper);padding:8px 11px;border:1px solid var(--line);border-radius:8px;background:#140f0c}select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.status{padding:13px 14px;color:var(--muted);font-size:.83rem;overflow-wrap:anywhere}table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:left}caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}thead{background:#19120e;color:#dab789;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em}th,td{padding:9px clamp(7px,2vw,14px);border-bottom:1px solid #483523;vertical-align:top}tbody tr:last-child>*{border-bottom:0}.rank{width:4rem;font-variant-numeric:tabular-nums;color:var(--gold)}.kills{width:clamp(5rem,19%,8rem);text-align:right;font-weight:800;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.pirate{font-weight:720;overflow-wrap:anywhere}.tag{display:inline-block;margin-right:.33em;color:var(--muted);font-size:.77rem;font-weight:600}tbody tr:first-child{background:#35251a}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="wc-app-mount"></div>
+<main>
+<header><p class="kicker">The Pirate Cove · Intelligence</p><h1>PvP Leaderboard</h1><p class="intro">Weekly snapshots of Cove PvP kills.</p></header>
+<section class="panel" aria-label="Recorded PvP standings">
+<div id="toolbar" class="toolbar" hidden><label for="week">Leaderboard week<select id="week"></select></label></div>
+<p id="status" class="status" role="status">Loading the PvP archive…</p>
+<table id="board" hidden><caption>PvP leaderboard snapshot</caption><thead><tr><th scope="col" class="rank">Rank</th><th scope="col">Pirate</th><th scope="col" class="kills">Kills</th></tr></thead><tbody id="rows"></tbody></table>
+<noscript><p class="status">Enable JavaScript to view the standings.</p></noscript>
+</section>
+</main>
+<script src="pvp.js" defer></script>
+</body></html>

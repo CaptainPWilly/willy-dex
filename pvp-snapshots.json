@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "weekStart": "2026-11-30",
+      "capturedAt": "2026-12-04T02:55:28.215Z",
+      "entries": [
+        {"rank":1,"name":"Lilith","tag":"ARG","kills":371},
+        {"rank":2,"name":"ThatsVeryCheese","tag":"ARG","kills":136},
+        {"rank":3,"name":"Guffin The Astronaut","tag":"ARG","kills":118},
+        {"rank":4,"name":"Reckoning","tag":"ARG","kills":60},
+        {"rank":5,"name":"RyderRocketship","tag":"ARG","kills":46},
+        {"rank":6,"name":"Catmaster81","tag":"ARG","kills":35},
+        {"rank":7,"name":"Rogue Prince","tag":"ARG","kills":34},
+        {"rank":8,"name":"Mortician Of Graveyard Islands","tag":"ARG","kills":29},
+        {"rank":9,"name":"Lost soul","tag":"ARG","kills":23},
+        {"rank":10,"name":"Watermellon","tag":"ARG","kills":5},
+        {"rank":11,"name":"ChezShork","tag":"ARG","kills":5}
+      ]
+    }
+  ]
+}
