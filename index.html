@@ -28,6 +28,7 @@
 .flip-face::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(110deg,transparent 27%,#ffebc51f 48%,transparent 68%);opacity:0;transform:translateX(-70%);transition:transform .72s ease,opacity .3s ease}
 .overlay.flipping .flip-face::after{opacity:.8;transform:translateX(70%)}
 .overlay-actions{flex-wrap:wrap;max-width:100%}
+.overlay-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #9f783c;border-radius:9px;background:#281f1b;color:#ffe3ac;text-decoration:none;font-weight:700}.overlay-actions a:focus-visible{outline:2px solid #f8d384;outline-offset:2px}
 .overlay-actions button{transition:background .16s ease,transform .16s ease}
 .overlay-actions button:active{transform:scale(.96)}
 .slot{transform-origin:center center}
@@ -210,6 +211,36 @@ function willyDateOnly(raw){
  const d=new Date(day+'T12:00:00Z');
  return Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'}).format(d);
 }
+let careerLoad=null,careerCards=new Map();
+const careerName=value=>String(value??'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
+const careerHref=c=>'pirate-careers.html#pirate/'+encodeURIComponent(c.name);
+function loadCareerCards(){
+ if(careerLoad)return careerLoad;
+ careerLoad=fetch('pirate-careers.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Careers unavailable');return r.json();})
+  .then(d=>{if(!Array.isArray(d.members))throw Error('Invalid careers data');careerCards=new Map(d.members.filter(p=>p.cardId).map(p=>[p.cardId,p]));return true;})
+  .catch(()=>{careerLoad=null;return false;});
+ return careerLoad;
+}
+function withCareer(c){
+ const p=careerCards.get(c.card_id);
+ if(!p||careerName(p.name)!==careerName(c.name))return c;
+ const copy={...c};
+ const formats=[['periods','joined','guild_join_history'],['departures','left','guild_leave_history'],['removals','removed','guild_removal_history']];
+ for(const [list,field,key] of formats){
+  if(!p[list]?.length)continue;
+  copy[key]=p[list].map(row=>{
+   const latest=(row.observations||[]).at(-1)||{};
+   return {date:row[field]||latest[field]||null,reportedAge:latest.ageText||row.ageText||null,
+    reportedOn:latest.reportedOn||row.reportedOn||row.reportedAt||row.source?.match(/\d{4}-\d{2}-\d{2}/)?.[0]||null,
+    precision:row.datePrecision||latest.datePrecision,left:field==='joined'?row.left:null,
+    identityAmbiguous:!!(latest.identityAmbiguous||row.identityAmbiguous||p.identityAmbiguous)};
+  });
+  const units={second:1/86400,minute:1/1440,hour:1/24,day:1,week:7,month:30.44,year:365.25};
+  const timestamp=r=>{if(r.date)return Date.parse(r.date);const age=r.reportedAge?.match(/^(\d+) (\w+?)s? ago$/);return age&&r.reportedOn?Date.parse(r.reportedOn)-Number(age[1])*(units[age[2]]||0)*86400000:-Infinity;};
+  copy[key].sort((a,b)=>timestamp(b)-timestamp(a));
+ }
+ return copy;
+}
 function guildJoinRows(c){
  const entries=Array.isArray(c.guild_join_history)?c.guild_join_history:[];
  if(!entries.length)return '';
@@ -250,6 +281,7 @@ function guildRemovalRows(c){
  }).join('')+'</div>';
 }
 function backContent(c){
+ c=withCareer(c);
  const lore=String(c.back_text??c.description??'').trim();
  const smmo=willyDateOnly(c.smmo_joined);
  const smmoBlock=smmo?'<div class="back-record"><div class="back-record-label">SMMO JOIN DATE</div><strong>'+safe(smmo)+'</strong></div>':'';
@@ -291,9 +323,11 @@ function spinTo(p){if(!filtered.length)return;if(reduced.matches){stop();positio
 function step(n){if(!filtered.length)return;spinTo(Math.round(target??position)+n)}
 function flipOpenCard(){const flipped=overlay.classList.toggle('flipped');const button=document.getElementById('flip-card');if(button)button.textContent=flipped?'↻ Show Front':'↻ Flip Card';button?.setAttribute('aria-pressed',String(flipped));overlay.classList.add('flipping')}
 let cardTrigger=null;
-function open(c){if(!overlay.classList.contains('open'))cardTrigger=document.activeElement;overlay.dataset.card=c.number;overlay.classList.remove('flipped','flipping');overlay.innerHTML='<div class="overlay-card"><div class="flip-inner"><div class="flip-face flip-front">'+frontContent(c)+'</div><div class="flip-face flip-back">'+backContent(c)+'</div></div></div><div class="overlay-actions"><button type="button" id="flip-card" aria-pressed="false">↻ Flip Card</button><button type="button" id="download-card">↓ Download PNG</button><button type="button" id="close-card">Close</button></div><div class="overlay-status" id="download-status" role="status" aria-live="polite"></div>';overlay.classList.add('open');overlay.focus();document.getElementById('close-card').onclick=close;document.getElementById('flip-card').onclick=flipOpenCard;document.querySelector('.overlay-card').addEventListener('click',e=>{if(!e.target.closest('.back-scroll, .history-scroll, .level-history'))flipOpenCard()});document.getElementById('download-card').onclick=()=>window.willyDexDownload(c,overlay.classList.contains('flipped')?'back':'front');wireHistory(overlay,c)}
+function open(c){if(!overlay.classList.contains('open'))cardTrigger=document.activeElement;overlay.dataset.card=c.number;overlay.classList.remove('flipped','flipping');overlay.innerHTML='<div class="overlay-card"><div class="flip-inner"><div class="flip-face flip-front">'+frontContent(c)+'</div><div class="flip-face flip-back">'+backContent(c)+'</div></div></div><div class="overlay-actions"><button type="button" id="flip-card" aria-pressed="false">↻ Flip Card</button><button type="button" id="download-card">↓ Download PNG</button><a href="'+safe(careerHref(c))+'">Pirate Career</a><button type="button" id="close-card">Close</button></div><div class="overlay-status" id="download-status" role="status" aria-live="polite"></div>';overlay.classList.add('open');overlay.focus();document.getElementById('close-card').onclick=close;document.getElementById('flip-card').onclick=flipOpenCard;document.querySelector('.overlay-card').addEventListener('click',e=>{if(!e.target.closest('.back-scroll, .history-scroll, .level-history'))flipOpenCard()});document.getElementById('download-card').onclick=()=>window.willyDexDownload(withCareer(c),overlay.classList.contains('flipped')?'back':'front');wireHistory(overlay,c);
+ if(!careerCards.size)loadCareerCards().then(ok=>{if(ok&&overlay.classList.contains('open')&&overlay.dataset.card===c.number){const back=overlay.querySelector('.flip-back'),scroll=back.querySelector('.back-scroll')?.scrollTop||0;back.innerHTML=backContent(c);const panel=back.querySelector('.back-scroll');if(panel)panel.scrollTop=scroll;}});
+}
 
-function close(){if(!overlay.classList.contains('open'))return;overlay.classList.remove('open','flipped','flipping');const trigger=cardTrigger;cardTrigger=null;if(trigger?.isConnected&&trigger!==document.body)trigger.focus({preventScroll:true});}
+function close(){if(!overlay.classList.contains('open'))return;const url=new URL(location.href);if(url.searchParams.has('card')){url.searchParams.delete('card');history.replaceState(null,'',url);}overlay.classList.remove('open','flipped','flipping');const trigger=cardTrigger;cardTrigger=null;if(trigger?.isConnected&&trigger!==document.body)trigger.focus({preventScroll:true});}
 overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
 overlay.addEventListener('transitionend',e=>{if(e.target.classList.contains('flip-inner'))overlay.classList.remove('flipping')});
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
@@ -305,7 +339,13 @@ wheel.addEventListener('pointerup',release);wheel.addEventListener('pointercance
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('open'))close();if(overlay.classList.contains('open')&&(e.key==='f'||e.key==='F')&&!e.repeat&&!e.target.closest('input,textarea,select')){e.preventDefault();flipOpenCard()}if(overlay.classList.contains('open')||viewMode==='binder'||e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();step(-1)}});
 showUndiscovered.onchange=refreshCards;search.oninput=refreshCards;
 search.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&filtered.length===1&&search.value.trim()){e.preventDefault();open(filtered[0]);}});sortSelect.onchange=refreshCards;reverseButton.onclick=()=>{descending=!descending;reverseButton.textContent=descending?'↑':'↓';reverseButton.setAttribute('aria-label',descending?'Use reverse sorting':'Use default sorting');refreshCards()};
-fetch('cards.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{cards=data.filter(c=>c.active_member===true);drawFilters();drawGuildFilters();filtered=sortedCards();position=0;cardLoad='ready';build()}).catch(()=>{cardLoad='error';build()});
+document.getElementById('random-draw-open').addEventListener('click',loadCareerCards,{once:true});
+function openLinkedCard(){
+ const number=new URLSearchParams(location.search).get('card');if(!number||!/^\d{1,3}$/.test(number))return;
+ const i=filtered.findIndex(c=>Number(c.number)===Number(number));if(i<0)return;
+ stop();position=i;paint();open(filtered[i]);
+}
+fetch('cards.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>{cards=data.filter(c=>c.active_member===true);drawFilters();drawGuildFilters();filtered=sortedCards();position=0;cardLoad='ready';build();openLinkedCard()}).catch(()=>{cardLoad='error';build()});
 window.willyDexGetCards=()=>cards.slice();
 window.willyDexGetFilteredCards=()=>sortedCards().slice();
 window.willyDexSetCards=function(updatedCards){cards=updatedCards.filter(c=>c.active_member===true);cardLoad='ready';drawFilters();drawGuildFilters();filtered=sortedCards();position=0;build()};

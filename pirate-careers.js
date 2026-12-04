@@ -283,7 +283,7 @@ function profile(p){
  '<div class="profile-stats"><div class="profile-stat"><strong>'+c.joined+'</strong><span>JOIN NOTICES</span></div>'+
  '<div class="profile-stat"><strong>'+c.left+'</strong><span>LEFT NOTICES</span></div>'+
  '<div class="profile-stat"><strong>'+c.removed+'</strong><span>REMOVAL NOTICES</span></div></div>'+
- '<div class="profile-links">'+(card?'<a class="profile-link" href="index.html">Willy Dex card #'+escape(card.number)+'</a>':'')+
+ '<div class="profile-links">'+(card?.active_member===true?'<a class="profile-link" href="index.html?card='+encodeURIComponent(card.number)+'">Willy Dex card #'+escape(card.number)+'</a>':'')+
  '<button type="button" class="copy-profile" id="copyProfile">Copy career summary</button></div>'+
  (card?'<p class="profile-intro" style="margin-top:14px">SMMO account join date: <strong>'+escape(joinDate)+'</strong> · Separate from guild entry</p>':'')+
  '<div class="profile-section-label">RECORDED CAREER TIMELINE · OLDEST FIRST</div>'+
