@@ -30,8 +30,31 @@ g.fillStyle='#a77945';g.fillRect(110,1102,980,3);writeLines(g,c.type||'PIRATE CO
 const frontLore=String(c.front_text??c.description??'').trim();writeLines(g,frontLore.length>78?'FLIP FOR FULL STORY':frontLore,600,1330,930,36,3,1.35,'#e7cb9e');
 g.fillStyle='#ab804e';g.fillRect(108,1480,984,3);text(g,'LVL '+(c.level??'—'),112,1561,46,'#ffe1aa','left','bold');text(g,c.date||'',1088,1561,34,'#edc798','right');
 return canvas}
-function drawBack(c,logo){const canvas=document.createElement('canvas');canvas.width=WIDTH;canvas.height=HEIGHT;const g=canvas.getContext('2d');g.fillStyle='#100f0e';g.fillRect(0,0,WIDTH,HEIGHT);strokes(g,25,25,1150,1630,34,'#d1a160',20);strokes(g,53,53,1094,1574,22,'#f3d493',3);strokes(g,69,69,1062,1542,17,'#986d3b',2);const lore=String(c.back_text??c.description??'').trim();if(logo)cover(g,logo,155,lore?175:350,890,lore?850:980);if(lore){g.fillStyle='#b68c56';g.fillRect(120,1040,960,3);text(g,c.name||'',600,1100,43,'#ffe0a4','center','bold');const linesArr=lines(g,lore,960,30,11);const spacing=40;linesArr.forEach((line,i)=>text(g,line,600,1190+i*spacing,30,'#ebcfa8'));}return canvas}
+function drawBack(c,logo,stats){
+ const canvas=document.createElement('canvas');canvas.width=WIDTH;canvas.height=HEIGHT;const g=canvas.getContext('2d');
+ g.fillStyle='#100f0e';g.fillRect(0,0,WIDTH,HEIGHT);strokes(g,25,25,1150,1630,34,'#d1a160',20);strokes(g,53,53,1094,1574,22,'#f3d493',3);strokes(g,69,69,1062,1542,17,'#986d3b',2);
+ const lore=String(c.back_text??c.description??'').trim();
+ const hasStats=stats&&Object.values(stats).some(x=>x.total!==null);
+ if(logo)cover(g,logo,155,hasStats?130:lore?175:350,890,hasStats?720:lore?850:980);
+ if(hasStats){
+  g.fillStyle='#b68c56';g.fillRect(120,880,960,3);
+  text(g,c.name||'',600,946,43,'#ffe0a4','center','bold');
+  text(g,'COVE STATS · ALL-TIME',600,1010,26,'#d6ad76','center','bold');
+  const labels={player:'PLAYER KILLS',npc:'NPC KILLS',steps:'STEPS'};
+  Object.entries(labels).forEach(([key,label],i)=>{
+   const x=270+i*330,item=stats[key],shown=item.total===null?'—':item.total.toLocaleString('en-US');
+   text(g,label,x,1060,24,'#d6ad76','center','bold');
+   text(g,shown,x,1112,Math.min(40,Math.floor(390/shown.length)),'#ffe5b9','center','bold');
+   if(item.capturedAt)text(g,new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeZone:'America/Los_Angeles'}).format(new Date(item.capturedAt)),x,1150,21,'#e2c49c');
+  });
+  if(lore)lines(g,lore,960,30,8).forEach((line,i)=>text(g,line,600,1230+i*40,30,'#ebcfa8'));
+ }else if(lore){
+  g.fillStyle='#b68c56';g.fillRect(120,1040,960,3);text(g,c.name||'',600,1100,43,'#ffe0a4','center','bold');
+  lines(g,lore,960,30,11).forEach((line,i)=>text(g,line,600,1190+i*40,30,'#ebcfa8'));
+ }
+ return canvas;
+}
 function toBlob(canvas){return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('PNG export failed')),'image/png'))}
-async function download(c,side='front'){const button=document.getElementById('download-card'),status=document.getElementById('download-status');if(!button||!status)return;button.disabled=true;status.textContent='Preparing high-resolution PNG…';try{const src=c.portrait||c.image;const picture=await portrait(side==='back'?('assets/willy-corp-logo-vector.svg?v=1'):src);const canvas=side==='back'?drawBack(c,picture):draw(c,picture);const blob=await toBlob(canvas);const record={schema:'willy-dex-card/v1',number:String(c.number),name:c.name||null,guild:c.guild||null,role:c.type||null,level:c.level??null,level_recorded:c.date||null,smmo_joined:c.smmo_joined||null,description:c.description||null,portrait:src||null,level_snapshots:levelRecords(c),side};const file=embedMetadata(await blob.arrayBuffer(),record);const url=URL.createObjectURL(file);const link=document.createElement('a');link.href=url;link.download='Willy-Dex-'+String(c.number).padStart(3,'0')+'-'+String(c.name||'card').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').slice(0,55)+'-'+side+'.png';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);status.textContent='PNG ready · Card #'+c.number+' metadata embedded.'}catch(e){status.textContent='Could not export: '+e.message}finally{button.disabled=false}}
+async function download(c,side='front'){const button=document.getElementById('download-card'),status=document.getElementById('download-status');if(!button||!status)return;button.disabled=true;status.textContent='Preparing high-resolution PNG…';try{const src=c.portrait||c.image;const statsSource=window.willyCoveCardStats;const [picture]=await Promise.all([portrait(side==='back'?('assets/willy-corp-logo-vector.svg?v=1'):src),side==='back'&&statsSource?statsSource.load():null]);const stats=side==='back'&&statsSource?statsSource.forCard(c):null;const canvas=side==='back'?drawBack(c,picture,stats):draw(c,picture);const blob=await toBlob(canvas);const record={schema:'willy-dex-card/v1',number:String(c.number),name:c.name||null,guild:c.guild||null,role:c.type||null,level:c.level??null,level_recorded:c.date||null,smmo_joined:c.smmo_joined||null,description:c.description||null,portrait:src||null,level_snapshots:levelRecords(c),...(stats?{cove_all_time_stats:stats}:{}),side};const file=embedMetadata(await blob.arrayBuffer(),record);const url=URL.createObjectURL(file);const link=document.createElement('a');link.href=url;link.download='Willy-Dex-'+String(c.number).padStart(3,'0')+'-'+String(c.name||'card').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').slice(0,55)+'-'+side+'.png';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);status.textContent='PNG ready · Card #'+c.number+' metadata embedded.'}catch(e){status.textContent='Could not export: '+e.message}finally{button.disabled=false}}
 window.willyDexDownload=download;
 })();
