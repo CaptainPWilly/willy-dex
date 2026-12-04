@@ -133,7 +133,16 @@
 .collectible-back .back-history-entry:last-child{border-bottom:0;padding-bottom:2px}
 .collectible-back .back-history-index{display:block;font-size:clamp(8px,1.8vw,10px);font-weight:700;letter-spacing:.05em;color:#bba18a}
 .collectible-back .back-history-entry small{display:block;margin-top:2px;font-size:clamp(8px,2vw,11px);color:#c4ad8b;line-height:1.3}
-.collectible-back .guild-leave-history{border-color:#885a46}.collectible-back .guild-leave-history .back-record-label{color:#e6ad91}.collectible-back .guild-leave-history .back-history-index{color:#d49e84}.collectible-back .back-scroll{scrollbar-gutter:stable} .collectible-back .guild-removal-history{border-color:#935b45}.collectible-back .guild-removal-history .back-record-label{color:#eda987}.collectible-back .guild-removal-history .back-history-index{color:#c5967c} </style><link rel="stylesheet" href="app-shell.css?v=2"><script src="app-shell.js?v=3" defer></script></head><body><div id="wc-app-mount"></div>
+.collectible-back .guild-leave-history{border-color:#885a46}.collectible-back .guild-leave-history .back-record-label{color:#e6ad91}.collectible-back .guild-leave-history .back-history-index{color:#d49e84}.collectible-back .back-scroll{scrollbar-gutter:stable} .collectible-back .guild-removal-history{border-color:#935b45}.collectible-back .guild-removal-history .back-record-label{color:#eda987}.collectible-back .guild-removal-history .back-history-index{color:#c5967c}
+/* Full level history fits the opened card; no off-canvas plot or overlapping dates. */
+.history-plot{position:relative;flex:1 1 0;min-width:0;min-height:0;width:100%}
+.history-plot svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.history-plot:focus-visible{outline:2px solid #ffe1aa;outline-offset:-2px}
+.history-detail .history-inspect{padding:3px 4px 4px;white-space:normal}
+.overlay-card,.overlay-actions,.overlay-status{flex-shrink:0}
+.overlay{overflow-y:auto;justify-content:safe center}
+@media(max-height:560px){.overlay-card{width:min(90vw,400px,max(240px,calc((100dvh - 128px) * 5 / 7)));max-height:none}}
+</style><link rel="stylesheet" href="app-shell.css?v=2"><script src="app-shell.js?v=3" defer></script></head><body><div id="wc-app-mount"></div>
 <header class="wc-header"><h1>Card Collection</h1></header>
 <section class="wc-console" aria-label="Card search, sorting and filtering">
   <div class="wc-main-row"><div class="wc-search"><label for="search">SEARCH</label><div class="bar"><input id="search" type="search" placeholder="Name, alias, #card, or role…" aria-label="Search cards"><span id="count" aria-live="polite">Loading cards…</span></div></div>
@@ -179,29 +188,70 @@ function levelHistory(c){
  for(const row of stored){const date=String(row?.date??row?.snapshot_date??'').trim();const level=Number(String(row?.level??'').replace(/,/g,''));if(!date||date==='???'||!Number.isFinite(level)||level<0)continue;const parsed=Date.parse(date);if(!Number.isFinite(parsed))continue;const key=new Date(parsed).toISOString().slice(0,10);byDate.set(key,{date:key,level});}
  return [...byDate.values()].sort((a,b)=>{const x=Date.parse(a.date),y=Date.parse(b.date);return Number.isFinite(x)&&Number.isFinite(y)?x-y:a.date.localeCompare(b.date)});
 }
-function historyContent(c){
- const rows=levelHistory(c);if(!rows.length)return '<div class="history-empty">NO LEVEL SNAPSHOTS YET</div>';
- const first=rows[0],last=rows[rows.length-1],gain=last.level-first.level,delta=(gain>0?'+':'')+gain.toLocaleString('en-US');
- const graph=(expanded)=>{
- const width=expanded?Math.max(310,rows.length*95):300,height=170,left=expanded?44:12,right=expanded?44:12,top=expanded?30:16,bottom=expanded?40:16;
- const timestamps=rows.map(r=>Date.parse(r.date)),timeStart=timestamps[0],timeSpan=Math.max(1,timestamps[timestamps.length-1]-timeStart);
+function levelGraph(rows,width,height,detail=false,selected=-1){
+ const gutter=detail?30:12,top=detail?12:16,bottom=detail?(height>=54?23:9):16;
+ const timestamps=rows.map(r=>Date.parse(r.date)),timeStart=timestamps[0],timeSpan=Math.max(1,timestamps.at(-1)-timeStart);
  const vals=rows.map(r=>r.level);
  const lowVal=Math.min(...vals),highVal=Math.max(...vals),spread=Math.max(1,highVal-lowVal),lo=Math.max(0,lowVal-spread*.2),hi=highVal+spread*.2;
- const x=i=>left+(rows.length===1?(width-left-right)/2:(timestamps[i]-timeStart)/timeSpan*(width-left-right));
- const y=v=>top+(hi-v)/(hi-lo)*(height-top-bottom);
+ const plotWidth=Math.max(0,width-2*gutter),plotHeight=Math.max(1,height-top-bottom);
+ const x=i=>gutter+(rows.length===1?plotWidth/2:(timestamps[i]-timeStart)/timeSpan*plotWidth);
+ const y=v=>top+(hi-v)/(hi-lo)*plotHeight;
  const p=vals.map((v,i)=>[x(i),y(v)]),line=p.map((v,i)=>(i?'L':'M')+v[0].toFixed(1)+' '+v[1].toFixed(1)).join(' ');
- const guides=[.25,.75].map(t=>'<line x1="0" x2="'+width+'" y1="'+(top+t*(height-top-bottom))+'" y2="'+(top+t*(height-top-bottom))+'" stroke="#a07c4f" stroke-opacity=".28" stroke-dasharray="3 5"/>').join('');
- const dots=p.map((pt,i)=>'<circle class="'+(expanded?'history-dot':'')+'" data-point="'+i+'" cx="'+pt[0]+'" cy="'+pt[1]+'" r="'+(expanded?5:3.5)+'" fill="#ffe1a4" stroke="#79512a" stroke-width="1.4">'+(expanded?'<title>'+safe(rows[i].date)+' · '+safe(rows[i].level.toLocaleString('en-US'))+' levels</title>':'')+'</circle>').join('');
- const labels=expanded?rows.map((r,i)=>'<text x="'+p[i][0]+'" y="'+(height-8)+'" text-anchor="middle" fill="#e2c49c" font-size="10">'+safe(r.date.slice(5))+'</text>').join(''):'';
- return '<svg class="history-line" width="'+width+'" height="170" viewBox="0 0 '+width+' '+height+'" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Recorded level progression">'+guides+'<path d="'+line+'" fill="none" stroke="#e4b572" stroke-width="'+(expanded?3:3.6)+'" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>'+dots+labels+'</svg>';
- };
- const preview='<div class="history-preview"><div class="history-preview-title">LEVEL PROGRESSION</div><div class="history-preview-graph">'+graph(false)+'</div><div class="history-preview-footer"><strong>'+safe(last.level.toLocaleString('en-US'))+' LVL</strong><span>'+safe(rows.length>1?delta+' GAIN':'FIRST RECORD')+'</span></div></div>';
- const details='<div class="history-detail"><div class="history-heading"><span>LEVEL HISTORY</span><span>'+rows.length+' RECORD'+(rows.length===1?'':'S')+'</span></div><div class="history-metrics"><strong>LVL '+safe(last.level.toLocaleString('en-US'))+'</strong><span>'+safe(rows.length>1?delta+' GAIN':'FIRST RECORD')+'</span></div><div class="history-scroll" tabindex="0" aria-label="Scroll history horizontally"><div class="history-graph-total">'+graph(true)+'</div></div><div class="history-inspect" aria-live="polite">Tap a point for level and date</div></div>';
+ const guides=[.25,.75].map(t=>'<line x1="'+gutter+'" x2="'+(width-gutter)+'" y1="'+(top+t*plotHeight)+'" y2="'+(top+t*plotHeight)+'" stroke="#a07c4f" stroke-opacity=".4" stroke-dasharray="3 5"/>').join('');
+ const pointLayer=p.map(([cx,cy],i)=>'<circle cx="'+cx+'" cy="'+cy+'" r="'+(i===selected?5.5:3.5)+'" fill="'+(i===selected?'#fff2cd':'#ffe1a4')+'" stroke="#79512a" stroke-width="1.4"/>').join('');
+ const hits=detail?p.map(([cx,cy],i)=>'<circle class="history-dot" data-point="'+i+'" cx="'+cx+'" cy="'+cy+'" r="9" fill="transparent"><title>'+safe(rows[i].date)+' · Level '+safe(rows[i].level.toLocaleString('en-US'))+'</title></circle>').join(''):'';
+ let labels='',prevLabel=-Infinity;
+ const last=p.length-1;
+ if(detail&&height>=54){
+  for(let i=0;i<p.length;i++){
+   const cx=p[i][0];
+   if(i!==0&&i!==last&&(cx-prevLabel<52||p[last][0]-cx<52))continue;
+   if(i===last&&i>0&&cx-prevLabel<36)continue;
+   labels+='<text x="'+cx+'" y="'+(height-7)+'" text-anchor="middle" fill="#e2c49c" font-size="10">'+safe(rows[i].date.slice(5))+'</text>';
+   prevLabel=cx;
+  }
+ }
+ return '<svg class="history-line" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="Recorded level progression, '+rows.length+' snapshots">'+guides+'<path d="'+line+'" fill="none" stroke="#e4b572" stroke-width="'+(detail?2.5:3.6)+'" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>'+pointLayer+labels+hits+'</svg>';
+}
+function historyContent(c){
+ const rows=levelHistory(c);if(!rows.length)return '<div class="history-empty">NO LEVEL SNAPSHOTS YET</div>';
+ const first=rows[0],last=rows.at(-1),gain=last.level-first.level,delta=(gain>0?'+':'')+gain.toLocaleString('en-US');
+ const preview='<div class="history-preview"><div class="history-preview-title">LEVEL PROGRESSION</div><div class="history-preview-graph">'+levelGraph(rows,300,170)+'</div><div class="history-preview-footer"><strong>'+safe(last.level.toLocaleString('en-US'))+' LVL</strong><span>'+safe(rows.length>1?delta+' GAIN':'FIRST RECORD')+'</span></div></div>';
+ const details='<div class="history-detail"><div class="history-heading"><span>LEVEL HISTORY</span><span>'+rows.length+' RECORD'+(rows.length===1?'':'S')+'</span></div><div class="history-metrics"><strong>LVL '+safe(last.level.toLocaleString('en-US'))+'</strong><span>'+safe(rows.length>1?delta+' GAIN':'FIRST RECORD')+'</span></div><div class="history-plot" tabindex="0" aria-label="Level chart. Use left and right arrow keys to browse records."></div><div class="history-inspect" aria-live="polite">Tap a point for level and date</div></div>';
  return '<div class="level-history">'+preview+details+'</div>';
 }
+let historyResize;
 function wireHistory(overlayEl,c){
- const history=overlayEl.querySelector('.history-detail');if(!history)return;const rows=levelHistory(c),inspect=history.querySelector('.history-inspect');
- history.querySelectorAll('.history-dot').forEach(point=>point.addEventListener('click',e=>{e.stopPropagation();const i=Number(point.dataset.point),r=rows[i];if(r)inspect.textContent=r.date+' · Level '+r.level.toLocaleString('en-US')+(i?' · '+(r.level-rows[i-1].level>=0?'+':'')+(r.level-rows[i-1].level).toLocaleString('en-US')+' since prior record':' · First record')}));
+ historyResize?.disconnect();
+ const history=overlayEl.querySelector('.history-detail');if(!history)return;
+ const rows=levelHistory(c),inspect=history.querySelector('.history-inspect'),plot=history.querySelector('.history-plot');
+ let selected=-1;
+ const render=()=>{
+  const width=plot.clientWidth,height=plot.clientHeight;
+  if(width>=60&&height>=22)plot.innerHTML=levelGraph(rows,width,height,true,selected);
+ };
+ const select=i=>{
+  const r=rows[i];if(!r)return;
+  selected=i;
+  const change=i?r.level-rows[i-1].level:null;
+  inspect.textContent=r.date+' · Level '+r.level.toLocaleString('en-US')+(change===null?'':' · '+(change>=0?'+':'')+change.toLocaleString('en-US')+' vs. prior');
+  render();
+ };
+ plot.addEventListener('click',e=>{
+  const point=e.target.closest('.history-dot');
+  if(point){e.stopPropagation();select(Number(point.dataset.point));}
+ });
+ plot.addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  e.preventDefault();e.stopPropagation();
+  const end=rows.length-1;
+  select(e.key==='Home'?0:e.key==='End'?end:selected<0?(e.key==='ArrowLeft'?end:0):Math.max(0,Math.min(end,selected+(e.key==='ArrowLeft'?-1:1))));
+ });
+ render();
+ if(typeof ResizeObserver==='function'){
+  historyResize=new ResizeObserver(render);
+  historyResize.observe(plot);
+ }
 }
 
 function frontContent(c){if(!c.image&&(c.name==='???'||!c.name))return '<div class="locked"><b>WILLY CORP. · #'+safe(c.number)+'</b><strong>???</strong><b>UNDISCOVERED</b></div>';const art=c.portrait||c.image;const lore=String(c.front_text??c.description??'').trim();const frontLore=lore.length>78?'FLIP FOR FULL STORY':(lore||'');return '<article class="collectible"><div class="card-top"><span class="card-name">'+safe(c.name)+'</span><span class="card-number">#'+safe(c.number)+'</span></div><div class="card-art">'+historyContent(c)+'</div><div class="card-role">'+safe(c.type||'PIRATE COVE')+'</div><div class="card-lore">'+safe(frontLore)+'</div><div class="card-bottom"><span>LVL '+safe(c.level??'—')+'</span><span>'+safe(c.date||'')+'</span></div></article>'}
@@ -344,9 +394,9 @@ function frame(now){const dt=Math.min((now-(lastTime||now))/16.667,2);lastTime=n
 function run(){if(!raf){lastTime=0;raf=requestAnimationFrame(frame)}}
 function spinTo(p){if(!filtered.length)return;if(reduced.matches){stop();position=Math.round(p);paint();return}target=p;run()}
 function step(n){if(!filtered.length)return;spinTo(Math.round(target??position)+n)}
-function flipOpenCard(){const flipped=overlay.classList.toggle('flipped');const button=document.getElementById('flip-card');if(button)button.textContent=flipped?'↻ Show Front':'↻ Flip Card';button?.setAttribute('aria-pressed',String(flipped));overlay.classList.add('flipping')}
+function flipOpenCard(){const flipped=overlay.classList.toggle('flipped');const plot=overlay.querySelector('.history-plot');if(plot)plot.tabIndex=flipped?-1:0;const button=document.getElementById('flip-card');if(button)button.textContent=flipped?'↻ Show Front':'↻ Flip Card';button?.setAttribute('aria-pressed',String(flipped));overlay.classList.add('flipping')}
 let cardTrigger=null;
-function open(c){if(!overlay.classList.contains('open'))cardTrigger=document.activeElement;overlay.dataset.card=c.number;overlay.classList.remove('flipped','flipping');overlay.innerHTML='<div class="overlay-card"><div class="flip-inner"><div class="flip-face flip-front">'+frontContent(c)+'</div><div class="flip-face flip-back">'+backContent(c)+'</div></div></div><div class="overlay-actions"><button type="button" id="flip-card" aria-pressed="false">↻ Flip Card</button><button type="button" id="download-card">↓ Download PNG</button><a href="'+safe(careerHref(c))+'">Pirate Career</a><button type="button" id="close-card">Close</button></div><div class="overlay-status" id="download-status" role="status" aria-live="polite"></div>';overlay.classList.add('open');overlay.focus();document.getElementById('close-card').onclick=close;document.getElementById('flip-card').onclick=flipOpenCard;document.querySelector('.overlay-card').addEventListener('click',e=>{if(!e.target.closest('.back-scroll, .history-scroll, .level-history'))flipOpenCard()});document.getElementById('download-card').onclick=()=>window.willyDexDownload(withCareer(c),overlay.classList.contains('flipped')?'back':'front');wireHistory(overlay,c);
+function open(c){if(!overlay.classList.contains('open'))cardTrigger=document.activeElement;overlay.dataset.card=c.number;overlay.classList.remove('flipped','flipping');overlay.innerHTML='<div class="overlay-card"><div class="flip-inner"><div class="flip-face flip-front">'+frontContent(c)+'</div><div class="flip-face flip-back">'+backContent(c)+'</div></div></div><div class="overlay-actions"><button type="button" id="flip-card" aria-pressed="false">↻ Flip Card</button><button type="button" id="download-card">↓ Download PNG</button><a href="'+safe(careerHref(c))+'">Pirate Career</a><button type="button" id="close-card">Close</button></div><div class="overlay-status" id="download-status" role="status" aria-live="polite"></div>';overlay.classList.add('open');overlay.focus();document.getElementById('close-card').onclick=close;document.getElementById('flip-card').onclick=flipOpenCard;document.querySelector('.overlay-card').addEventListener('click',e=>{if(!e.target.closest('.back-scroll, .level-history'))flipOpenCard()});document.getElementById('download-card').onclick=()=>window.willyDexDownload(withCareer(c),overlay.classList.contains('flipped')?'back':'front');wireHistory(overlay,c);
  const refreshBack=ok=>{if(!ok||!overlay.classList.contains('open')||overlay.dataset.card!==c.number)return;
   const back=overlay.querySelector('.flip-back'),scroll=back.querySelector('.back-scroll')?.scrollTop||0;
   const focused=back.contains(document.activeElement)?document.activeElement.getAttribute('href'):null;
@@ -357,7 +407,7 @@ function open(c){if(!overlay.classList.contains('open'))cardTrigger=document.act
  if(!bankTotals.size)loadBankCards().then(refreshBack);
 }
 
-function close(){if(!overlay.classList.contains('open'))return;const url=new URL(location.href);if(url.searchParams.has('card')){url.searchParams.delete('card');history.replaceState(null,'',url);}overlay.classList.remove('open','flipped','flipping');const trigger=cardTrigger;cardTrigger=null;if(trigger?.isConnected&&trigger!==document.body)trigger.focus({preventScroll:true});}
+function close(){if(!overlay.classList.contains('open'))return;historyResize?.disconnect();const url=new URL(location.href);if(url.searchParams.has('card')){url.searchParams.delete('card');history.replaceState(null,'',url);}overlay.classList.remove('open','flipped','flipping');const trigger=cardTrigger;cardTrigger=null;if(trigger?.isConnected&&trigger!==document.body)trigger.focus({preventScroll:true});}
 overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
 overlay.addEventListener('transitionend',e=>{if(e.target.classList.contains('flip-inner'))overlay.classList.remove('flipping')});
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
