@@ -16,6 +16,7 @@
     ]},
     {id:'media',title:'Media',pages:[
       {id:'videos',title:'Video Library',url:'checkins/index.html'},
+      {id:'pnn',title:'PNN',url:'pnn.html'},
       {id:'studio',title:'Video Studio',url:'checkins/studio.html'}
     ]},
     {id:'tools',title:'Tools',pages:[

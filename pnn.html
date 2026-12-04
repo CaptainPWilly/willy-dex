@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<title>PNN | Willy Dex</title>
+<link rel="stylesheet" href="app-shell.css?v=2">
+<link rel="stylesheet" href="pnn.css">
+<script src="app-shell.js?v=4" defer></script>
+<script src="pnn.js" defer></script>
+</head>
+<body>
+<div id="wc-app-mount"></div>
+<main class="pnn">
+  <header class="pnn-header">
+    <div><p class="pnn-kicker">THE PIRATE COVE · VIDEO ARCHIVE</p><h1>PNN</h1><p class="pnn-subtitle">Pirate News Network</p></div>
+    <a id="pnn-youtube" class="pnn-link" href="https://www.youtube.com/@ARGPNN">All uploads on YouTube ↗</a>
+  </header>
+  <p id="pnn-status" role="status">Loading the archive…</p>
+  <section id="pnn-player" class="pnn-player" aria-label="PNN player" hidden>
+    <div id="pnn-frame"></div>
+    <div class="pnn-now"><strong id="pnn-now-title">PNN uploads</strong><a id="pnn-watch" href="https://www.youtube.com/@ARGPNN">Watch on YouTube ↗</a></div>
+  </section>
+  <section id="pnn-episodes" aria-labelledby="pnn-episode-heading" hidden>
+    <h2 id="pnn-episode-heading">Episodes</h2>
+    <ul class="pnn-episodes" id="pnn-grid"></ul>
+  </section>
+  <noscript><p>Enable JavaScript to load the PNN video archive.</p></noscript>
+</main>
+</body>
+</html>

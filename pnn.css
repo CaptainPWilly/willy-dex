@@ -1,0 +1,26 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#100d0b;color:#f5dfb7;font:16px/1.5 system-ui,sans-serif}
+[hidden]{display:none!important}
+.pnn{width:min(100% - 32px,1040px);margin:clamp(24px,5vw,68px) auto 60px}
+.pnn-header{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:20px;border-bottom:1px solid #604a36;padding-bottom:16px}
+.pnn-kicker{font-size:.68rem;font-weight:750;letter-spacing:.15em;color:#d9ad76;margin:0}
+.pnn h1{font:700 clamp(2.8rem,9vw,5.2rem)/1 Georgia,serif;margin:.12em 0 0;color:#ffe6bb}
+.pnn h2{font:700 1.5rem Georgia,serif;margin:28px 0 12px}
+.pnn-link{color:#ffe0a3;border:1px solid #795d3f;background:#211914;border-radius:7px;padding:10px 14px;text-decoration:none;font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;min-height:44px}
+.pnn a:hover{text-decoration:underline}
+.pnn a:focus-visible{outline:2px solid #ffe0a3;outline-offset:3px}
+.pnn-player{width:100%;max-width:900px;margin:auto;background:#181210;border:1px solid #604a36;border-radius:12px;overflow:hidden}
+.pnn-player iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+#pnn-status{color:#cfb597}
+.pnn-episodes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:14px}
+.pnn-episodes a{display:flex;flex-direction:column;overflow:hidden;border-radius:8px;border:1px solid #604a36;color:#ffe6bb;background:#201913;text-decoration:none;height:100%}
+.pnn-episodes img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#38291e}
+.pnn-episodes strong{display:block;padding:10px 12px;overflow-wrap:anywhere}
+.pnn-subtitle{margin:6px 0 0;color:#cfb597}
+.pnn-now{padding:12px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.pnn-now a{color:#e4bc82;font-size:.9rem}
+.pnn-vertical iframe{width:min(100%,340px);height:min(70vh,600px);aspect-ratio:auto;margin:auto}
+.pnn-episodes a{position:relative}
+.pnn-episodes a[aria-current=true],.pnn-episodes a:hover{border-color:#e4bc82}
+.pnn-kind{position:absolute;top:8px;left:8px;background:#181210;border-radius:4px;padding:2px 7px;color:#ffe6bb;font-size:.69rem;font-weight:750}
