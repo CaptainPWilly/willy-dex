@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "metric": "player",
+      "ts": 1796425232045,
+      "entries": [
+        {
+          "rank": 1,
+          "name": "SAWTOOTH",
+          "tag": "ARG",
+          "total": 165718
+        },
+        {
+          "rank": 2,
+          "name": "Ra I Cursed God of the Sun",
+          "tag": "ARG",
+          "total": 156470
+        },
+        {
+          "rank": 3,
+          "name": "Rogue Prince",
+          "tag": "ARG",
+          "total": 60782
+        },
+        {
+          "rank": 4,
+          "name": "Plates",
+          "tag": "ARG",
+          "total": 52150
+        },
+        {
+          "rank": 5,
+          "name": "Reckoning",
+          "tag": "ARG",
+          "total": 41472
+        },
+        {
+          "rank": 6,
+          "name": "junny",
+          "tag": "ARG",
+          "total": 32233
+        },
+        {
+          "rank": 7,
+          "name": "Techliar",
+          "tag": "ARG",
+          "total": 29274
+        },
+        {
+          "rank": 8,
+          "name": "ThatsVeryCheese",
+          "tag": "ARG",
+          "total": 25385
+        },
+        {
+          "rank": 9,
+          "name": "Luna I The crazy cannoneer",
+          "tag": "ARG",
+          "total": 20761
+        },
+        {
+          "rank": 10,
+          "name": "Lilith",
+          "tag": "ARG",
+          "total": 10436
+        },
+        {
+          "rank": 11,
+          "name": "Sebulbatron",
+          "tag": "ARG",
+          "total": 10005
+        },
+        {
+          "rank": 12,
+          "name": "Guffin The Astronaut",
+          "tag": "ARG",
+          "total": 6145
+        },
+        {
+          "rank": 13,
+          "name": "Catmaster81",
+          "tag": "ARG",
+          "total": 5763
+        },
+        {
+          "rank": 14,
+          "name": "The Ghost of Willys Bird",
+          "tag": "ARG",
+          "total": 5625
+        },
+        {
+          "rank": 15,
+          "name": "Mortician Of Graveyard Islands",
+          "tag": "ARG",
+          "total": 5386
+        },
+        {
+          "rank": 16,
+          "name": "RyderRocketship",
+          "tag": "ARG",
+          "total": 5300
+        },
+        {
+          "rank": 17,
+          "name": "Captain P Willy",
+          "tag": "ARG",
+          "total": 4728
+        },
+        {
+          "rank": 18,
+          "name": "Arrogaddu",
+          "tag": "ARG",
+          "total": 3928
+        },
+        {
+          "rank": 19,
+          "name": "Scarlet",
+          "tag": "ARG",
+          "total": 3620
+        },
+        {
+          "rank": 20,
+          "name": "Sulfrum",
+          "tag": "ARG",
+          "total": 2707
+        },
+        {
+          "rank": 21,
+          "name": "ChezShork",
+          "tag": "ARG",
+          "total": 2072
+        },
+        {
+          "rank": 22,
+          "name": "g0jiraz",
+          "tag": "ARG",
+          "total": 1629
+        },
+        {
+          "rank": 23,
+          "name": "Watermellon",
+          "tag": "ARG",
+          "total": 1328
+        },
+        {
+          "rank": 24,
+          "name": "Tunchi I Celestial Alignment",
+          "tag": "ARG",
+          "total": 1327
+        },
+        {
+          "rank": 25,
+          "name": "Don866",
+          "tag": "ARG",
+          "total": 1210
+        },
+        {
+          "rank": 26,
+          "name": "Lost soul",
+          "tag": "ARG",
+          "total": 1075
+        },
+        {
+          "rank": 27,
+          "name": "Roronoa Zoro",
+          "tag": "ARG",
+          "total": 880
+        },
+        {
+          "rank": 28,
+          "name": "Toasty I Harbinger of Crumbs",
+          "tag": "ARG",
+          "total": 507
+        },
+        {
+          "rank": 29,
+          "name": "Zanarkan",
+          "tag": "ARG",
+          "total": 449
+        },
+        {
+          "rank": 30,
+          "name": "Vladimir056",
+          "tag": "ARG",
+          "total": 369
+        },
+        {
+          "rank": 31,
+          "name": "Vamp1r1zum",
+          "tag": "ARG",
+          "total": 253
+        },
+        {
+          "rank": 32,
+          "name": "JoyBoy",
+          "tag": "ARG",
+          "total": 229
+        },
+        {
+          "rank": 33,
+          "name": "MEGALOW",
+          "tag": "ARG",
+          "total": 128
+        },
+        {
+          "rank": 34,
+          "name": "Hannahbae",
+          "tag": "ARG",
+          "total": 110
+        },
+        {
+          "rank": 35,
+          "name": "BOBBY Jon",
+          "tag": "ARG",
+          "total": 89
+        },
+        {
+          "rank": 36,
+          "name": "Dogdeath",
+          "tag": "ARG",
+          "total": 72
+        },
+        {
+          "rank": 37,
+          "name": "Roxyhoxy",
+          "tag": "ARG",
+          "total": 71
+        },
+        {
+          "rank": 38,
+          "name": "RipAshura",
+          "tag": "ARG",
+          "total": 66
+        },
+        {
+          "rank": 39,
+          "name": "CactusJ1912",
+          "tag": "ARG",
+          "total": 38
+        },
+        {
+          "rank": 40,
+          "name": "Alchenz",
+          "tag": "ARG",
+          "total": 26
+        },
+        {
+          "rank": 41,
+          "name": "OtherEnergy",
+          "tag": "ARG",
+          "total": 23
+        },
+        {
+          "rank": 42,
+          "name": "Pinkpanther336",
+          "tag": "ARG",
+          "total": 22
+        },
+        {
+          "rank": 43,
+          "name": "Kain",
+          "tag": "ARG",
+          "total": 19
+        },
+        {
+          "rank": 44,
+          "name": "Sierra",
+          "tag": "ARG",
+          "total": 14
+        },
+        {
+          "rank": 45,
+          "name": "LordCorwin",
+          "tag": "ARG",
+          "total": 10
+        },
+        {
+          "rank": 46,
+          "name": "EvilSanta",
+          "tag": "ARG",
+          "total": 10
+        },
+        {
+          "rank": 47,
+          "name": "Gimbly",
+          "tag": "ARG",
+          "total": 7
+        },
+        {
+          "rank": 48,
+          "name": "FartHammer",
+          "tag": "ARG",
+          "total": 4
+        },
+        {
+          "rank": 49,
+          "name": "AsdAsd998",
+          "tag": "ARG",
+          "total": 2
+        },
+        {
+          "rank": 50,
+          "name": "DARDMAN",
+          "tag": "ARG",
+          "total": 0
+        },
+        {
+          "rank": 51,
+          "name": "C H I M C K E N",
+          "tag": "ARG",
+          "total": 0
+        },
+        {
+          "rank": 52,
+          "name": "The Ghostwriter",
+          "tag": "ARG",
+          "total": 0
+        },
+        {
+          "rank": 53,
+          "name": "Titant8",
+          "tag": "ARG",
+          "total": 0
+        },
+        {
+          "rank": 54,
+          "name": "Akumar",
+          "tag": "ARG",
+          "total": 0
+        },
+        {
+          "rank": 55,
+          "name": "Alastor121",
+          "tag": "ARG",
+          "total": 0
+        }
+      ]
+    }
+  ]
+}
