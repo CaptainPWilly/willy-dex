@@ -152,7 +152,7 @@ let cards=[],filtered=cards,cardLoad='loading';
 const stage=document.getElementById('stage'),wheel=document.getElementById('wheel'),overlay=document.getElementById('overlay'),search=document.getElementById('search');
 const binder=document.getElementById('binder'),viewWheel=document.getElementById('view-wheel'),viewBinder=document.getElementById('view-binder');
 let viewMode='wheel';
-const slots=[];let position=0,target=null,velocity=0,lastTime=0,raf=0,dragging=false,dragStart=0,dragLast=0,dragTime=0,travel=0,ignoreClickUntil=0;
+const slots=[];let position=0,target=null,velocity=0,lastTime=0,raf=0,dragging=false,dragPointer=null,dragStart=0,dragStartY=0,dragLast=0,dragTime=0,ignoreClickUntil=0;
 const sortSelect=document.getElementById('sort'),reverseButton=document.getElementById('reverse');let descending=false;
 const showUndiscovered=document.getElementById('show-undiscovered');
 const filterChips=document.getElementById('filter-chips'),activeTags=new Set();
@@ -314,7 +314,7 @@ function refreshCards(){stop();const current=filtered.length?filtered[wrap(Math.
 function buildBinder(){binder.replaceChildren();if(!filtered.length){const msg=document.createElement('div');msg.className='binder-empty';msg.textContent='No cards match the current filters.';binder.append(msg);return}for(const c of filtered){const item=document.createElement('div');item.className='binder-item';item.tabIndex=0;item.setAttribute('role','button');item.setAttribute('aria-label','Open card '+c.number+' '+c.name);item.innerHTML=frontContent(c);item.addEventListener('click',()=>open(c));item.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}});binder.append(item)}}
 function setView(mode){viewMode=mode;const b=mode==='binder';if(b)stop();binder.hidden=!b;wheel.hidden=b;document.querySelector('.controls').hidden=b;document.querySelector('.tip').hidden=b;viewBinder.setAttribute('aria-pressed',String(b));viewWheel.setAttribute('aria-pressed',String(!b));build()}
 viewBinder.addEventListener('click',()=>setView('binder'));viewWheel.addEventListener('click',()=>setView('wheel'));
-function build(){document.getElementById('count').textContent=cardLoad==='loading'?'Loading cards…':cardLoad==='error'?'Cards unavailable':activeTags.size||activeGuilds.size||search.value.trim()?filtered.filter(c=>c.name&&c.name!=='???').length+' MATCHES':filtered.length+' / '+cards.length+' GUILDIES';if(viewMode==='binder'){buildBinder();return;}stage.innerHTML='';slots.length=0;if(!filtered.length){document.getElementById('selected').textContent='0 MATCHES';const el=document.createElement('div');el.className='no-results';el.textContent='No cards match the current filters or visibility setting.';stage.append(el);return}filtered.forEach((c,i)=>{const el=document.createElement('div');el.className='slot';el.innerHTML=content(c);el.setAttribute('role','button');el.tabIndex=0;el.setAttribute('aria-label','Card '+c.number+' '+c.name);el.addEventListener('click',()=>{if(performance.now()<ignoreClickUntil)return;const d=deltaFor(i);if(Math.abs(d)<.45){stop();open(c)}else spinTo(position+d)});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}});stage.append(el);slots.push(el)});paint()}
+function build(){document.getElementById('count').textContent=cardLoad==='loading'?'Loading cards…':cardLoad==='error'?'Cards unavailable':activeTags.size||activeGuilds.size||search.value.trim()?filtered.filter(c=>c.name&&c.name!=='???').length+' MATCHES':filtered.length+' / '+cards.length+' GUILDIES';if(viewMode==='binder'){buildBinder();return;}stage.innerHTML='';slots.length=0;if(!filtered.length){document.getElementById('selected').textContent='0 MATCHES';const el=document.createElement('div');el.className='no-results';el.textContent='No cards match the current filters or visibility setting.';stage.append(el);return}filtered.forEach((c,i)=>{const el=document.createElement('div');el.className='slot';el.innerHTML=content(c);el.setAttribute('role','button');el.tabIndex=0;el.setAttribute('aria-label','Card '+c.number+' '+c.name);el.addEventListener('click',e=>{if(e.detail>0&&performance.now()<ignoreClickUntil)return;const d=deltaFor(i);stop();position+=d;paint();open(c)});el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}});stage.append(el);slots.push(el)});paint()}
 function paint(){if(!filtered.length)return;const spread=Math.min(wheel.clientWidth*.355,250),nearest=wrap(Math.round(position),filtered.length);document.getElementById('selected').textContent='#'+filtered[nearest].number;for(let i=0;i<slots.length;i++){const d=deltaFor(i),a=Math.abs(d),el=slots[i];if(a>5.2){el.style.display='none';continue}el.style.display='grid';const angle=Math.max(-55,Math.min(55,d*14));el.style.transform='translate(-50%,-50%) translateX('+(d*spread)+'px) translateZ('+(-a*46)+'px) rotateY('+(-angle)+'deg) scale('+(1-Math.min(a,5)*.055)+')';el.style.opacity=String(Math.max(.20,1-a*.14));el.style.filter='brightness('+(Math.max(.55,1-a*.09))+')';el.style.zIndex=String(100-Math.round(a*10));el.style.pointerEvents=a>3.8?'none':'auto'}}
 function stop(){if(raf)cancelAnimationFrame(raf);raf=0;target=null;velocity=0;lastTime=0}
 function frame(now){const dt=Math.min((now-(lastTime||now))/16.667,2);lastTime=now;if(target!==null){const diff=target-position;velocity+=diff*.085*dt;velocity*=Math.pow(.72,dt);position+=velocity*dt;if(Math.abs(diff)<.002&&Math.abs(velocity)<.002){position=target;velocity=0;target=null}}else{position+=velocity*dt;velocity*=Math.pow(.947,dt);if(Math.abs(velocity)<.012){target=Math.round(position);velocity=0}}paint();if(target!==null||Math.abs(velocity)>.001)raf=requestAnimationFrame(frame);else{raf=0;lastTime=0}}
@@ -332,10 +332,32 @@ overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
 overlay.addEventListener('transitionend',e=>{if(e.target.classList.contains('flip-inner'))overlay.classList.remove('flipping')});
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
 wheel.addEventListener('wheel',e=>{e.preventDefault();if(overlay.classList.contains('open')||!filtered.length)return;target=null;position+=Math.max(-2.5,Math.min(2.5,(Math.abs(e.deltaY)>Math.abs(e.deltaX)?e.deltaY:e.deltaX)*.004));velocity=Math.max(-.45,Math.min(.45,velocity+(Math.abs(e.deltaY)>Math.abs(e.deltaX)?e.deltaY:e.deltaX)*.0002));paint();run()},{passive:false});
-wheel.addEventListener('pointerdown',e=>{if(e.button!==0||!filtered.length)return;stop();dragging=true;dragStart=dragLast=e.clientX;dragTime=performance.now();travel=0;wheel.setPointerCapture(e.pointerId)});
-wheel.addEventListener('pointermove',e=>{if(!dragging)return;const now=performance.now(),dx=e.clientX-dragLast,dt=Math.max(1,now-dragTime),amount=-dx/Math.max(75,wheel.clientWidth*.20);position+=amount;const instant=amount/(dt/16.667);velocity=velocity*.55+instant*.45;travel+=Math.abs(dx);dragLast=e.clientX;dragTime=now;paint()});
-function release(){if(!dragging)return;dragging=false;ignoreClickUntil=travel>7?performance.now()+250:0;if(reduced.matches){position=Math.round(position);velocity=0;paint();return}if(performance.now()-dragTime>100)velocity=0;velocity=Math.max(-.65,Math.min(.65,velocity*1.2));run()}
-wheel.addEventListener('pointerup',release);wheel.addEventListener('pointercancel',release);wheel.addEventListener('lostpointercapture',release);
+// Keep a simple click targeted at its card. Capture only after a swipe starts.
+wheel.addEventListener('pointerdown',e=>{
+ if(e.button!==0||e.isPrimary===false||dragPointer!==null||!filtered.length||overlay.classList.contains('open'))return;
+ stop();dragPointer=e.pointerId;dragging=false;dragStart=dragLast=e.clientX;dragStartY=e.clientY;dragTime=performance.now();ignoreClickUntil=0;
+});
+window.addEventListener('pointermove',e=>{
+ if(e.pointerId!==dragPointer)return;
+ if(!dragging){
+  const moved=Math.abs(e.clientX-dragStart);
+  if(moved<=7||(e.pointerType!=='mouse'&&moved<Math.abs(e.clientY-dragStartY)))return;
+  dragging=true;
+  try{wheel.setPointerCapture?.(e.pointerId)}catch{}
+ }
+ const now=performance.now(),dx=e.clientX-dragLast,dt=Math.max(1,now-dragTime),amount=-dx/Math.max(75,wheel.clientWidth*.20);
+ position+=amount;const instant=amount/(dt/16.667);velocity=velocity*.55+instant*.45;dragLast=e.clientX;dragTime=now;paint();
+},{passive:true});
+function release(e){
+ if(e.pointerId!==dragPointer)return;
+ dragPointer=null;
+ if(!dragging)return;
+ dragging=false;ignoreClickUntil=performance.now()+250;
+ if(reduced.matches){position=Math.round(position);velocity=0;paint();return;}
+ if(e.type!=='pointerup'||performance.now()-dragTime>100)velocity=0;
+ velocity=Math.max(-.65,Math.min(.65,velocity*1.2));run();
+}
+window.addEventListener('pointerup',release);window.addEventListener('pointercancel',release);wheel.addEventListener('lostpointercapture',release);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('open'))close();if(overlay.classList.contains('open')&&(e.key==='f'||e.key==='F')&&!e.repeat&&!e.target.closest('input,textarea,select')){e.preventDefault();flipOpenCard()}if(overlay.classList.contains('open')||viewMode==='binder'||e.target.closest('input,textarea,select,[contenteditable]'))return;if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();step(-1)}});
 showUndiscovered.onchange=refreshCards;search.oninput=refreshCards;
 search.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&filtered.length===1&&search.value.trim()){e.preventDefault();open(filtered[0]);}});sortSelect.onchange=refreshCards;reverseButton.onclick=()=>{descending=!descending;reverseButton.textContent=descending?'↑':'↓';reverseButton.setAttribute('aria-label',descending?'Use reverse sorting':'Use default sorting');refreshCards()};
