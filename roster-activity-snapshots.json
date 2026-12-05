@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "guild": "The Pirate Cove",
+  "description": "Activity observations from supplied in-game roster snapshots, not membership changes. Relative last-active labels are preserved as displayed.",
+  "snapshots": [
+    {
+      "date": "2026-12-05",
+      "reportedAt": "2026-12-05T02:04:37.461-08:00",
+      "secondPartReportedAt": "2026-12-05T02:05:06.633-08:00",
+      "coverage": "partial",
+      "observedCount": 46,
+      "referenceRoster": {
+        "date": "2026-12-04",
+        "count": 55,
+        "blob": "36027d3f974f661a5b6a1d8a102ffc3fc99afcf3"
+      },
+      "members": [
+        {
+          "name": "Alchenz",
+          "tag": "ARG",
+          "level": 164,
+          "lastActive": "0 seconds ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Captain P Willy",
+          "tag": "ARG",
+          "level": 8006,
+          "lastActive": "5 seconds ago",
+          "rolesShown": [
+            "Leader",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Lost soul",
+          "tag": "ARG",
+          "level": 4466,
+          "lastActive": "51 seconds ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Roronoa Zoro",
+          "tag": "ARG",
+          "level": 5498,
+          "lastActive": "2 minutes ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Watermellon",
+          "tag": "ARG",
+          "level": 9316,
+          "lastActive": "6 minutes ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Roxyhoxy",
+          "tag": "ARG",
+          "level": 2209,
+          "lastActive": "16 minutes ago",
+          "rolesShown": []
+        },
+        {
+          "name": "ChezShork",
+          "tag": "ARG",
+          "level": 1887,
+          "lastActive": "21 minutes ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "ThatsVeryCheese",
+          "tag": "ARG",
+          "level": 24657,
+          "lastActive": "23 minutes ago",
+          "rolesShown": [
+            "Co-Leader",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "MEGALOW",
+          "tag": "ARG",
+          "level": 21374,
+          "lastActive": "1 hour ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Plates",
+          "tag": "ARG",
+          "level": 55399,
+          "lastActive": "1 hour ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Arrogaddu",
+          "tag": "ARG",
+          "level": 4146,
+          "lastActive": "2 hours ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Lilith",
+          "tag": "ARG",
+          "level": 31953,
+          "lastActive": "2 hours ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Hannahbae",
+          "tag": "ARG",
+          "level": 1203,
+          "lastActive": "3 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Rogue Prince",
+          "tag": "ARG",
+          "level": 53643,
+          "lastActive": "5 hours ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Dogdeath",
+          "tag": "ARG",
+          "level": 5457,
+          "lastActive": "6 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Reckoning",
+          "tag": "ARG",
+          "level": 236,
+          "lastActive": "6 hours ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Guffin The Astronaut",
+          "tag": "ARG",
+          "level": 2638,
+          "lastActive": "7 hours ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Luna I The crazy cannoneer",
+          "tag": "ARG",
+          "level": 12251,
+          "lastActive": "8 hours ago",
+          "rolesShown": [
+            "Co-Leader",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "C H I M C K E N",
+          "tag": "ARG",
+          "level": 65957,
+          "lastActive": "9 hours ago",
+          "rolesShown": [
+            "Officer"
+          ]
+        },
+        {
+          "name": "Mortician Of Graveyard Islands",
+          "tag": "ARG",
+          "level": 4651,
+          "lastActive": "9 hours ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "The Ghost of Willys Bird",
+          "tag": "ARG",
+          "level": 9532,
+          "lastActive": "9 hours ago",
+          "rolesShown": [
+            "Co-Leader",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Catmaster81",
+          "tag": "ARG",
+          "level": 7588,
+          "lastActive": "9 hours ago",
+          "rolesShown": [
+            "Co-Leader",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Vamp1r1zum",
+          "tag": "ARG",
+          "level": 501,
+          "lastActive": "11 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "FartHammer",
+          "tag": "ARG",
+          "level": 760,
+          "lastActive": "11 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "OtherEnergy",
+          "tag": "ARG",
+          "level": 5867,
+          "lastActive": "11 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Vladimir056",
+          "tag": "ARG",
+          "level": 20633,
+          "lastActive": "14 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Sulfrum",
+          "tag": "ARG",
+          "level": 19491,
+          "lastActive": "14 hours ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Ra I Cursed God of the Sun",
+          "tag": "ARG",
+          "level": 60024,
+          "lastActive": "22 hours ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Titant8",
+          "tag": "ARG",
+          "level": 6343,
+          "lastActive": "1 day ago",
+          "rolesShown": []
+        },
+        {
+          "name": "RyderRocketship",
+          "tag": "ARG",
+          "level": 8842,
+          "lastActive": "1 day ago",
+          "rolesShown": [
+            "Co-Leader",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "Gimbly",
+          "tag": "ARG",
+          "level": 2135,
+          "lastActive": "1 day ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Akumar",
+          "tag": "ARG",
+          "level": 499,
+          "lastActive": "1 day ago",
+          "rolesShown": []
+        },
+        {
+          "name": "JoyBoy",
+          "tag": "ARG",
+          "level": 1739,
+          "lastActive": "2 days ago",
+          "rolesShown": [
+            "Officer"
+          ]
+        },
+        {
+          "name": "Kain",
+          "tag": "ARG",
+          "level": 243,
+          "lastActive": "2 days ago",
+          "rolesShown": []
+        },
+        {
+          "name": "DARDMAN",
+          "tag": "ARG",
+          "level": 185,
+          "lastActive": "2 days ago",
+          "rolesShown": []
+        },
+        {
+          "name": "BOBBY Jon",
+          "tag": "ARG",
+          "level": 417,
+          "lastActive": "3 days ago",
+          "rolesShown": []
+        },
+        {
+          "name": "SAWTOOTH",
+          "tag": "ARG",
+          "level": 219067,
+          "lastActive": "1 week ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "CactusJ1912",
+          "tag": "ARG",
+          "level": 1085,
+          "lastActive": "1 week ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Sierra",
+          "tag": "ARG",
+          "level": 4147,
+          "lastActive": "1 week ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Techliar",
+          "tag": "ARG",
+          "level": 13258,
+          "lastActive": "1 week ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Don866",
+          "tag": "ARG",
+          "level": 1487,
+          "lastActive": "1 week ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Tunchi I Celestial Alignment",
+          "tag": "ARG",
+          "level": 4040,
+          "lastActive": "1 week ago",
+          "rolesShown": []
+        },
+        {
+          "name": "Scarlet",
+          "tag": "ARG",
+          "level": 12481,
+          "lastActive": "2 weeks ago",
+          "rolesShown": [
+            "Warrior"
+          ]
+        },
+        {
+          "name": "junny",
+          "tag": "ARG",
+          "level": 27513,
+          "lastActive": "2 weeks ago",
+          "rolesShown": [
+            "Officer",
+            "Warrior"
+          ]
+        },
+        {
+          "name": "The Ghostwriter",
+          "tag": "ARG",
+          "level": 2465,
+          "lastActive": "3 weeks ago",
+          "rolesShown": [
+            "Author"
+          ]
+        },
+        {
+          "name": "g0jiraz",
+          "tag": "ARG",
+          "level": 39502,
+          "lastActive": "1 month ago",
+          "rolesShown": []
+        }
+      ]
+    }
+  ]
+}
