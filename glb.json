@@ -5131,6 +5131,262 @@
           "experience": 227046
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "capturedAt": "2026-12-05T01:16:10.477-08:00",
+      "guilds": [
+        {
+          "rank": 1,
+          "name": "Umbral",
+          "experience": 99331936
+        },
+        {
+          "rank": 2,
+          "name": "Helheim",
+          "experience": 79105546
+        },
+        {
+          "rank": 3,
+          "name": "Ascended",
+          "experience": 33475069
+        },
+        {
+          "rank": 4,
+          "name": "The Cult Of SV",
+          "experience": 31756422
+        },
+        {
+          "rank": 5,
+          "name": "Nein Roots",
+          "experience": 24452481
+        },
+        {
+          "rank": 6,
+          "name": "Rain Factory",
+          "experience": 22290034
+        },
+        {
+          "rank": 7,
+          "name": "ETERNAL GLADIATORS",
+          "experience": 16655797
+        },
+        {
+          "rank": 8,
+          "name": "Shadow Garden",
+          "experience": 16261017
+        },
+        {
+          "rank": 9,
+          "name": "The Resistance",
+          "experience": 13939438
+        },
+        {
+          "rank": 10,
+          "name": "Coven",
+          "experience": 13482070
+        },
+        {
+          "rank": 11,
+          "name": "Kairos",
+          "experience": 11926649
+        },
+        {
+          "rank": 12,
+          "name": "The Knights Who Say Yee",
+          "experience": 11721583
+        },
+        {
+          "rank": 13,
+          "name": "Lucky Ones",
+          "experience": 11706040
+        },
+        {
+          "rank": 14,
+          "name": "SOLO",
+          "experience": 7822168
+        },
+        {
+          "rank": 15,
+          "name": "Blazing Beasts",
+          "experience": 7019014
+        },
+        {
+          "rank": 16,
+          "name": "Chronos Continuum",
+          "experience": 6719650
+        },
+        {
+          "rank": 17,
+          "name": "Dante's Inferno Room",
+          "experience": 5634192
+        },
+        {
+          "rank": 18,
+          "name": "ПРОСТОР | PROSTOR",
+          "experience": 5384255
+        },
+        {
+          "rank": 19,
+          "name": "Nightwings",
+          "experience": 4887058
+        },
+        {
+          "rank": 20,
+          "name": "The Pirate Cove",
+          "experience": 3735405
+        },
+        {
+          "rank": 21,
+          "name": "Wolf",
+          "experience": 3626619
+        },
+        {
+          "rank": 22,
+          "name": "Wolf Pack",
+          "experience": 2917369
+        },
+        {
+          "rank": 23,
+          "name": "The Scarlet Legion",
+          "experience": 2912538
+        },
+        {
+          "rank": 24,
+          "name": "Zealous Zenith Kitties",
+          "experience": 2573602
+        },
+        {
+          "rank": 25,
+          "name": "Demolition's Great Kingdom",
+          "experience": 2357943
+        },
+        {
+          "rank": 26,
+          "name": "Golden Arrows",
+          "experience": 2211682
+        },
+        {
+          "rank": 27,
+          "name": "Graveyard",
+          "experience": 2109385
+        },
+        {
+          "rank": 28,
+          "name": "Dead Poets Society",
+          "experience": 2082750
+        },
+        {
+          "rank": 29,
+          "name": "The Forest",
+          "experience": 1477300
+        },
+        {
+          "rank": 30,
+          "name": "[Slums] Guild",
+          "experience": 1283303
+        },
+        {
+          "rank": 31,
+          "name": "Still Friendly Too",
+          "experience": 1257492
+        },
+        {
+          "rank": 32,
+          "name": "Clutched",
+          "experience": 1138676
+        },
+        {
+          "rank": 33,
+          "name": "Black Dragon",
+          "experience": 989605
+        },
+        {
+          "rank": 34,
+          "name": "Heaven and Hell",
+          "experience": 976150
+        },
+        {
+          "rank": 35,
+          "name": "Legacy",
+          "experience": 935813
+        },
+        {
+          "rank": 36,
+          "name": "Necromancer's Den",
+          "experience": 745305
+        },
+        {
+          "rank": 37,
+          "name": "The Bankers Guild",
+          "experience": 700000
+        },
+        {
+          "rank": 38,
+          "name": "Friendly",
+          "experience": 675580
+        },
+        {
+          "rank": 39,
+          "name": "Asgard",
+          "experience": 531429
+        },
+        {
+          "rank": 40,
+          "name": "The Deers 🦌",
+          "experience": 514404
+        },
+        {
+          "rank": 41,
+          "name": "Paul Bunyan",
+          "experience": 382902
+        },
+        {
+          "rank": 42,
+          "name": "Rattlers",
+          "experience": 375684
+        },
+        {
+          "rank": 43,
+          "name": "The Light Bearers",
+          "experience": 313623
+        },
+        {
+          "rank": 44,
+          "name": "Magazyn Ryb",
+          "experience": 300000
+        },
+        {
+          "rank": 45,
+          "name": "Pho Bo Warriors",
+          "experience": 285379
+        },
+        {
+          "rank": 46,
+          "name": "Haunted House",
+          "experience": 278313
+        },
+        {
+          "rank": 47,
+          "name": "OLETHROS",
+          "experience": 272966
+        },
+        {
+          "rank": 48,
+          "name": "Brasil Grind 🇧🇷",
+          "experience": 258200
+        },
+        {
+          "rank": 49,
+          "name": "The Potato Legion",
+          "experience": 240000
+        },
+        {
+          "rank": 50,
+          "name": "The Cursed Legion",
+          "experience": 227046
+        }
+      ]
     }
   ]
 }
