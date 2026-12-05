@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<title>Alliances | Willy Dex</title>
+<link rel="stylesheet" href="app-shell.css?v=2">
+<script src="app-shell.js?v=7" defer></script>
+<script src="alliances.js" defer></script>
+<style>
+:root{color-scheme:dark;--paper:#f5dfbb;--muted:#c7ad8e;--gold:#edbc7c;--line:#5c422e}
+*{box-sizing:border-box}body{margin:0;background:#100d0b;color:var(--paper);font:15px/1.48 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:clamp(22px,5vw,45px) clamp(12px,4vw,36px) 54px}
+h1,h2,p{margin:0}h1{font:700 clamp(2.62rem,8vw,4.4rem)/1 Georgia,serif;letter-spacing:-.04em}
+.kicker{margin:0 0 8px;font-size:.73rem;color:var(--gold);text-transform:uppercase;font-weight:800;letter-spacing:.155em}
+#alliance-status{margin:10px 0 17px;color:var(--muted);font-size:.87rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+article{min-width:0;background:#211911;border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+article h2{font-size:1rem;overflow-wrap:anywhere}article p{margin-top:3px;color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
+article time, .since{display:block;margin-top:5px;color:var(--gold);font-size:.77rem}
+@media(max-width:540px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="wc-app-mount"></div>
+<main>
+<header><p class="kicker">The Pirate Cove · Intelligence</p><h1>Alliances</h1></header>
+<p id="alliance-status" role="status">Loading the latest alliance snapshot…</p>
+<section id="alliance-list" class="grid" aria-label="Current alliance list"></section>
+<noscript>Enable JavaScript to see the recorded alliances.</noscript>
+</main>
+</body>
+</html>

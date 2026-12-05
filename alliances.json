@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-04T16:29:34.884-08:00",
+      "alliances": [
+        {
+          "guild": "Chronos Continuum",
+          "tag": "Ѧ",
+          "pirate": "Saitama",
+          "sinceText": "Since 4 weeks ago"
+        },
+        {
+          "guild": "The Resistance",
+          "tag": "RST",
+          "pirate": "Gravyy",
+          "sinceText": "Since 1 month ago"
+        },
+        {
+          "guild": "SOLO",
+          "tag": "S",
+          "pirate": "call me Far",
+          "sinceText": "Since 7 months ago"
+        },
+        {
+          "guild": "Nein Roots",
+          "tag": "NIX",
+          "pirate": "SmilePlease",
+          "sinceText": "Since 9 months ago"
+        },
+        {
+          "guild": "Shadow Garden",
+          "tag": "SG",
+          "pirate": "Shadow",
+          "sinceText": "Since 9 months ago"
+        },
+        {
+          "guild": "Blazing Beasts",
+          "tag": "BB",
+          "pirate": "Vex",
+          "sinceText": "Since 9 months ago"
+        }
+      ]
+    }
+  ]
+}

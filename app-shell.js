@@ -12,6 +12,7 @@
     ]},
     {id:'intelligence',title:'Intelligence',pages:[
       {id:'wars',title:'War Intel',url:'wars.html'},
+      {id:'alliances',title:'Alliances',url:'alliances.html'},
       {id:'leaderboards',title:'Cove Leaderboards',url:'leaderboards.html'},
       {id:'pvp',title:'PvP Archive',url:'pvp.html'},
       {id:'glb',title:'Global Leaderboard',url:'glb.html'}
