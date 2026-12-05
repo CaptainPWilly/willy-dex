@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<title>Data Checklist | Willy Dex</title>
+<link rel="stylesheet" href="app-shell.css?v=2">
+<link rel="stylesheet" href="data-checklist.css">
+<script src="app-shell.js?v=8" defer></script>
+<script type="module" src="data-checklist.mjs"></script>
+</head>
+<body>
+<div id="wc-app-mount"></div>
+<main class="desk">
+<header class="desk-header">
+<p class="eyebrow">The Pirate Cove · Tools</p>
+<h1>Data Checklist</h1>
+<p>See what was last uploaded, what needs a refresh, and where to send it.</p>
+</header>
+<div class="desk-controls"><p id="checked" role="status" aria-live="polite">Checking the Dex sources…</p><label><input type="checkbox" id="attention"> Needs attention only</label><button id="refresh" type="button">Refresh</button></div>
+<div id="checklist" aria-busy="true"></div>
+<footer class="desk-footer"><p>Times are Pacific. Discord items use receipt time; site items use the latest data-file commit. Green is fresh, amber is due, red is overdue. Archived sources don’t need regular updates.</p>
+<p>“Submit for review” opens a public GitHub issue draft. Don’t include secrets or private information.</p></footer>
+<p class="sr-only" id="copy-status" aria-live="polite"></p>
+<noscript>Enable JavaScript to check the current uploads.</noscript>
+</main>
+</body>
+</html>

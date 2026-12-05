@@ -23,6 +23,7 @@
       {id:'studio',title:'Video Studio',url:'checkins/studio.html'}
     ]},
     {id:'tools',title:'Tools',pages:[
+      {id:'checklist',title:'Data Checklist',url:'data-checklist.html'},
       {id:'tags',title:'SMMO Tags',url:'smmo-tags.html'}
     ]},
     {id:'pete',title:'Scurvy Pete',pages:[

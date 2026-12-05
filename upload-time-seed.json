@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "cards.json": {
+      "blob": "36027d3f974f661a5b6a1d8a102ffc3fc99afcf3",
+      "at": "2026-12-04T21:55:20Z"
+    },
+    "glb.json": {
+      "blob": "7ca531ffe0aeaf2d0225b22e22ea3827be0710fd",
+      "at": "2026-12-05T00:01:59Z"
+    },
+    "wars.json": {
+      "blob": "8a37b7ff3010ba8821bfa9a5a512d866e4e35d77",
+      "at": "2026-12-05T00:08:44Z"
+    },
+    "war-victories.json": {
+      "blob": "68304ff27832cbb11ad006c4b49555ccb26be21a",
+      "at": "2026-10-29T19:48:55Z"
+    },
+    "alliances.json": {
+      "blob": "947d5bd0391efb6879926103ceced7f76c978aac",
+      "at": "2026-12-05T00:30:27Z"
+    },
+    "guild-bank.json": {
+      "blob": "b5957014a86b11df8a913a927b2e455353c7d548",
+      "at": "2026-12-04T00:29:10Z"
+    },
+    "pirate-careers.json": {
+      "blob": "0b20d3044946a8864fb4d03ef57b0be865fb5ad0",
+      "at": "2026-12-04T21:55:20Z"
+    },
+    "pnn.json": {
+      "blob": "b51999a91c508f5bcaed6cc8863077f93486f873",
+      "at": "2026-12-04T01:09:27Z"
+    },
+    "smmo-tags.json": {
+      "blob": "1a8e5beee85d64249cb7febaeadbca5b0eed6e74",
+      "at": "2026-11-10T23:57:11Z"
+    },
+    "pvp-snapshots.json": {
+      "blob": "b733324d1d1b357d2272c2cf781998258119f290",
+      "at": "2026-12-04T03:04:21Z"
+    }
+  }
+}
