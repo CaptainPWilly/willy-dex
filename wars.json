@@ -449,6 +449,225 @@
           "warId": "war-snapshot-20261029-23"
         }
       ]
+    },
+    {
+      "id": "cove-2026-12-04-afternoon-war-report",
+      "capturedAt": "2026-12-04T16:08:11.286-08:00",
+      "savedAt": "2026-12-05T00:08:40.916Z",
+      "source": "User supplied SMMO guild war report, Pacific 2026-12-04",
+      "raw": "The Pirate Cove\nClutched\n102 Kills\n54 Kills\nThis war started 5 hours ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nDuck Hunters United\n1,368 Kills\n0 Kills\nThis war started 1 month ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nThe Second Sanctuary\n1,152 Kills\n0 Kills\nThis war started 4 weeks ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nR💜YALTIES👑\n171 Kills\n0 Kills\nThis war started 6 hours ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nGityx\n153 Kills\n0 Kills\nThis war started 6 hours ago\n\nInspect War\nAttackable Players\n\nUmbral\nThe Pirate Cove\n1,404 Kills\n0 Kills\nThis war started 2 weeks ago\n\nInspect War\nAttackable Players\n\nThe Cult Of SV\nThe Pirate Cove\n386 Kills\n210 Kills\nThis war started 6 days ago\n\nInspect War\nAttackable Players\n\nCoven\nThe Pirate Cove\n13 Kills\n6 Kills\nThis war started 15 hours ago\n\nInspect War\nAttackable Players\n\nGolden Arrows\nThe Pirate Cove\n846 Kills\n130 Kills\nThis war started 2 months ago\n\nInspect War\nAttackable Players\n\nHelheim\nThe Pirate Cove\n1,500 Kills\n51 Kills\nThis war ended 4 hours ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nRadiant Dawn\n1,497 Kills\n0 Kills\nThis war started 4 weeks ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\n1 INCH WINNERS\n1,500 Kills\n0 Kills\nThis war ended 4 hours ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nThe Arcane Archives\n1,350 Kills\n0 Kills\nThis war started 4 weeks ago\n\nInspect War\nAttackable Players\n\nSanctuary\nThe Pirate Cove\n554 Kills\n85 Kills\nThis war started 4 months ago\n\nInspect War\nAttackable Players\n\nKairos\nThe Pirate Cove\n566 Kills\n120 Kills\nThis war started 2 weeks ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nMurder Corp\n1,070 Kills\n0 Kills\nThis war started 1 year ago\n\nInspect War\nAttackable Players\n\nDemolition's Great Kingdom\nThe Pirate Cove\n645 Kills\n123 Kills\nThis war started 1 month ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nJuicy Tail\n81 Kills\n0 Kills\nThis war started 6 hours ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nThe MerryMen of SMMO\n32 Kills\n0 Kills\nThis war started 6 hours ago\n\nInspect War\nAttackable Players\n\nThe Knights Who Say Yee\nThe Pirate Cove\n62 Kills\n39 Kills\nThis war started 5 days ago\n\nInspect War\nAttackable Players\n\nThe Pirate Cove\nFemboy Hooters\n22 Kills\n0 Kills\nThis war started 6 hours ago",
+      "wars": [
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Clutched",
+          "killsA": 102,
+          "killsB": 54,
+          "ageText": "This war started 5 hours ago",
+          "ageDays": 0.20833333333333331,
+          "status": "active",
+          "warId": "war-snapshot-20261204-01"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Duck Hunters United",
+          "killsA": 1368,
+          "killsB": 0,
+          "ageText": "This war started 1 month ago",
+          "ageDays": 30.44,
+          "status": "active",
+          "warId": "war-snapshot-20261204-02"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "The Second Sanctuary",
+          "killsA": 1152,
+          "killsB": 0,
+          "ageText": "This war started 4 weeks ago",
+          "ageDays": 28,
+          "status": "active",
+          "warId": "war-snapshot-20261204-03"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "R💜YALTIES👑",
+          "killsA": 171,
+          "killsB": 0,
+          "ageText": "This war started 6 hours ago",
+          "ageDays": 0.25,
+          "status": "active",
+          "warId": "war-snapshot-20261204-04"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Gityx",
+          "killsA": 153,
+          "killsB": 0,
+          "ageText": "This war started 6 hours ago",
+          "ageDays": 0.25,
+          "status": "active",
+          "warId": "war-snapshot-20261204-05"
+        },
+        {
+          "guildA": "Umbral",
+          "guildB": "The Pirate Cove",
+          "killsA": 1404,
+          "killsB": 0,
+          "ageText": "This war started 2 weeks ago",
+          "ageDays": 14,
+          "status": "active",
+          "warId": "war-snapshot-20261204-06"
+        },
+        {
+          "guildA": "The Cult Of SV",
+          "guildB": "The Pirate Cove",
+          "killsA": 386,
+          "killsB": 210,
+          "ageText": "This war started 6 days ago",
+          "ageDays": 6,
+          "status": "active",
+          "warId": "war-snapshot-20261204-07"
+        },
+        {
+          "guildA": "Coven",
+          "guildB": "The Pirate Cove",
+          "killsA": 13,
+          "killsB": 6,
+          "ageText": "This war started 15 hours ago",
+          "ageDays": 0.625,
+          "status": "active",
+          "warId": "war-snapshot-20261204-08"
+        },
+        {
+          "guildA": "Golden Arrows",
+          "guildB": "The Pirate Cove",
+          "killsA": 846,
+          "killsB": 130,
+          "ageText": "This war started 2 months ago",
+          "ageDays": 60.88,
+          "status": "active",
+          "warId": "war-snapshot-20261029-07"
+        },
+        {
+          "guildA": "Helheim",
+          "guildB": "The Pirate Cove",
+          "killsA": 1500,
+          "killsB": 51,
+          "ageText": "This war ended 4 hours ago",
+          "ageDays": 0.16666666666666666,
+          "status": "ended",
+          "warId": "war-snapshot-20261204-10"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Radiant Dawn",
+          "killsA": 1497,
+          "killsB": 0,
+          "ageText": "This war started 4 weeks ago",
+          "ageDays": 28,
+          "status": "active",
+          "warId": "war-snapshot-20261204-11"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "1 INCH WINNERS",
+          "killsA": 1500,
+          "killsB": 0,
+          "ageText": "This war ended 4 hours ago",
+          "ageDays": 0.16666666666666666,
+          "status": "ended",
+          "warId": "war-snapshot-20261204-12"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "The Arcane Archives",
+          "killsA": 1350,
+          "killsB": 0,
+          "ageText": "This war started 4 weeks ago",
+          "ageDays": 28,
+          "status": "active",
+          "warId": "war-snapshot-20261204-13"
+        },
+        {
+          "guildA": "Sanctuary",
+          "guildB": "The Pirate Cove",
+          "killsA": 554,
+          "killsB": 85,
+          "ageText": "This war started 4 months ago",
+          "ageDays": 121.76,
+          "status": "active",
+          "warId": "war-snapshot-20261029-08"
+        },
+        {
+          "guildA": "Kairos",
+          "guildB": "The Pirate Cove",
+          "killsA": 566,
+          "killsB": 120,
+          "ageText": "This war started 2 weeks ago",
+          "ageDays": 14,
+          "status": "active",
+          "warId": "war-snapshot-20261204-15"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Murder Corp",
+          "killsA": 1070,
+          "killsB": 0,
+          "ageText": "This war started 1 year ago",
+          "ageDays": 365.25,
+          "status": "active",
+          "warId": "war-snapshot-20261029-14"
+        },
+        {
+          "guildA": "Demolition's Great Kingdom",
+          "guildB": "The Pirate Cove",
+          "killsA": 645,
+          "killsB": 123,
+          "ageText": "This war started 1 month ago",
+          "ageDays": 30.44,
+          "status": "active",
+          "warId": "war-snapshot-20261029-12"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Juicy Tail",
+          "killsA": 81,
+          "killsB": 0,
+          "ageText": "This war started 6 hours ago",
+          "ageDays": 0.25,
+          "status": "active",
+          "warId": "war-snapshot-20261204-18"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "The MerryMen of SMMO",
+          "killsA": 32,
+          "killsB": 0,
+          "ageText": "This war started 6 hours ago",
+          "ageDays": 0.25,
+          "status": "active",
+          "warId": "war-snapshot-20261204-19"
+        },
+        {
+          "guildA": "The Knights Who Say Yee",
+          "guildB": "The Pirate Cove",
+          "killsA": 62,
+          "killsB": 39,
+          "ageText": "This war started 5 days ago",
+          "ageDays": 5,
+          "status": "active",
+          "warId": "war-snapshot-20261204-20"
+        },
+        {
+          "guildA": "The Pirate Cove",
+          "guildB": "Femboy Hooters",
+          "killsA": 22,
+          "killsB": 0,
+          "ageText": "This war started 6 hours ago",
+          "ageDays": 0.25,
+          "status": "active",
+          "warId": "war-snapshot-20261204-21"
+        }
+      ]
     }
   ]
 }
