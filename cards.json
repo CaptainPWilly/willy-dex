@@ -269,14 +269,32 @@
         "precision": "relative-only",
         "left": null,
         "source": "SMMO join notification pasted 2026-10-29"
+      },
+      {
+        "date": null,
+        "reportedAge": "1 day ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild join notices supplied 2026-12-09",
+        "left": null
       }
     ],
     "active_member": true,
     "member_roster_verified_on": "2026-12-04",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild join notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "005",
@@ -1206,12 +1224,22 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-04",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "019",
@@ -1530,12 +1558,22 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-04",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "024",
@@ -1829,12 +1867,22 @@
         "ambiguousIdentity": false
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-04",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "028",
@@ -3385,12 +3433,22 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-04",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "053",
@@ -3911,12 +3969,22 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-04",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "3 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "062",
@@ -4775,12 +4843,22 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-04",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04"
+    "role_source": "SMMO roster supplied 2026-12-04",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "3 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "076",
@@ -5131,7 +5209,7 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-083",
-    "active_member": true,
+    "active_member": false,
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -5162,11 +5240,21 @@
     "tags": [
       "Member"
     ],
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
     "role_source": "SMMO roster supplied 2026-12-04",
-    "last_active": "2 weeks ago"
+    "last_active": "2 weeks ago",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "084",
@@ -5349,13 +5437,22 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-088",
-    "active_member": false,
+    "active_member": true,
     "portrait": null,
     "description": "???",
     "front_text": "???",
     "back_text": "",
     "smmo_joined": "???",
-    "guild_join_history": [],
+    "guild_join_history": [
+      {
+        "date": null,
+        "reportedAge": "17 minutes ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild join notices supplied 2026-12-09",
+        "left": null
+      }
+    ],
     "level_snapshots": [
       {
         "date": "2026-11-14",
@@ -5372,8 +5469,9 @@
     "tags": [
       "Member"
     ],
-    "membership_status": "former",
-    "membership_status_verified_on": "2026-12-03"
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-09",
+    "membership_status_source": "SMMO guild join notices supplied 2026-12-09"
   },
   {
     "number": "089",
@@ -5475,7 +5573,7 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-091",
-    "active_member": true,
+    "active_member": false,
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -5506,11 +5604,21 @@
     "tags": [
       "Member"
     ],
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
     "role_source": "SMMO roster supplied 2026-12-04",
-    "last_active": "1 week ago"
+    "last_active": "1 week ago",
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "3 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
+      }
+    ]
   },
   {
     "number": "092",
@@ -5906,10 +6014,10 @@
     "roles": [
       "Member"
     ],
-    "active_member": true,
-    "membership_status": "current",
+    "active_member": false,
+    "membership_status": "former",
     "member_roster_verified_on": "2026-12-04",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
     "role_source": "SMMO roster supplied 2026-12-04",
     "last_active": "1 week ago",
@@ -5921,6 +6029,16 @@
       {
         "date": "2026-12-04",
         "level": 242
+      }
+    ],
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
       }
     ]
   },
@@ -5945,10 +6063,10 @@
     "roles": [
       "Member"
     ],
-    "active_member": true,
-    "membership_status": "current",
+    "active_member": false,
+    "membership_status": "former",
     "member_roster_verified_on": "2026-12-04",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
     "role_source": "SMMO roster supplied 2026-12-04",
     "last_active": "1 week ago",
@@ -5960,6 +6078,16 @@
       {
         "date": "2026-12-04",
         "level": 5
+      }
+    ],
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
       }
     ]
   },
@@ -5984,10 +6112,10 @@
     "roles": [
       "Member"
     ],
-    "active_member": true,
-    "membership_status": "current",
+    "active_member": false,
+    "membership_status": "former",
     "member_roster_verified_on": "2026-12-04",
-    "membership_status_verified_on": "2026-12-04",
+    "membership_status_verified_on": "2026-12-09",
     "role_verified_on": "2026-12-04",
     "role_source": "SMMO roster supplied 2026-12-04",
     "last_active": "2 weeks ago",
@@ -5999,6 +6127,16 @@
       {
         "date": "2026-12-04",
         "level": 161
+      }
+    ],
+    "membership_status_source": "SMMO guild removal notices supplied 2026-12-09",
+    "guild_removal_history": [
+      {
+        "date": null,
+        "reportedAge": "4 days ago",
+        "reportedOn": "2026-12-09",
+        "precision": "relative-only",
+        "source": "SMMO guild removal notices supplied 2026-12-09"
       }
     ]
   }
