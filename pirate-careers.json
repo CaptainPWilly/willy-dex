@@ -5,7 +5,7 @@
     {
       "name": "Don866",
       "cardId": "willy-dex-093",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -40,7 +40,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "SAWTOOTH",
@@ -80,12 +82,14 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Sierra",
       "cardId": "willy-dex-078",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -111,7 +115,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "The Ghostwriter",
@@ -159,7 +165,7 @@
     {
       "name": "BOBBY Jon",
       "cardId": "willy-dex-069",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -185,7 +191,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "Demon",
@@ -365,12 +373,14 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "ChezShork",
       "cardId": "willy-dex-073",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -396,7 +406,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "TurtleHermit",
@@ -477,7 +489,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "elysecat",
@@ -897,7 +911,7 @@
     {
       "name": "DARDMAN",
       "cardId": "willy-dex-021",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -923,7 +937,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "MooseJuice",
@@ -1802,7 +1818,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Pokemon go",
@@ -2027,7 +2045,7 @@
     {
       "name": "Gimbly",
       "cardId": "willy-dex-006",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -2053,7 +2071,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "XxMANZZxX",
@@ -2113,9 +2133,9 @@
       ]
     },
     {
-      "name": "Gimbly Beans",
-      "cardId": null,
-      "membershipStatus": "unknown",
+      "name": "gimbly beans",
+      "cardId": "willy-dex-107",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -2166,7 +2186,10 @@
             }
           ]
         }
-      ]
+      ],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Elias Zephyr",
@@ -2912,7 +2935,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Properstorm1",
@@ -4074,7 +4099,7 @@
           "sourceOrder": 3
         }
       ],
-      "membershipVerifiedOn": "2026-12-09",
+      "membershipVerifiedOn": "2026-12-27",
       "removals": [
         {
           "removed": null,
@@ -4085,8 +4110,8 @@
           "sourceOrder": 6
         }
       ],
-      "membershipStatusSource": "SMMO guild join notices supplied 2026-12-09",
-      "membershipStatusEvidence": "Latest supplied membership notice; not an independent complete roster verification."
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Norton",
@@ -5148,7 +5173,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "LajiGang",
@@ -7625,7 +7652,7 @@
     {
       "name": "Tyxx113",
       "cardId": "willy-dex-017",
-      "membershipStatus": "former",
+      "membershipStatus": "current",
       "periods": [
         {
           "joined": null,
@@ -7651,7 +7678,7 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-03",
+      "membershipVerifiedOn": "2026-12-27",
       "removals": [
         {
           "removed": null,
@@ -7670,7 +7697,9 @@
             }
           ]
         }
-      ]
+      ],
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Master of the leaves",
@@ -8358,7 +8387,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Teodor347",
@@ -8608,7 +8639,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Ameruu",
@@ -8689,7 +8722,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "EmployeeHermes",
@@ -9247,7 +9282,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "One16thunder",
@@ -10745,7 +10782,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Wasteland",
@@ -11110,7 +11149,7 @@
     {
       "name": "Hannahbae",
       "cardId": "willy-dex-013",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -11136,7 +11175,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "Spooky Meris",
@@ -13863,7 +13904,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Conlie",
@@ -16156,7 +16199,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Knyesx",
@@ -18323,7 +18368,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "thingmabob",
@@ -19092,7 +19139,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "PridefulPrinceV",
@@ -20815,7 +20864,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Tunkluv",
@@ -21174,7 +21225,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Bizzle21",
@@ -21837,7 +21890,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Malsar the Frog Man",
@@ -27277,7 +27332,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Cmpred",
@@ -27390,7 +27447,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Catmaster81",
@@ -27470,7 +27529,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Blackhalo",
@@ -32109,7 +32170,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Beeeeezy",
@@ -32817,7 +32880,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Ra I Cursed God of the Sun",
@@ -32868,7 +32933,7 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04",
+      "membershipVerifiedOn": "2026-12-27",
       "departures": [
         {
           "left": null,
@@ -32887,7 +32952,9 @@
             }
           ]
         }
-      ]
+      ],
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "GOODLUCKGG",
@@ -32929,7 +32996,7 @@
           "sourceOrder": 0
         }
       ],
-      "membershipVerifiedOn": "2026-12-09",
+      "membershipVerifiedOn": "2026-12-27",
       "departures": [
         {
           "left": null,
@@ -32949,8 +33016,8 @@
           ]
         }
       ],
-      "membershipStatusSource": "SMMO guild join notices supplied 2026-12-09",
-      "membershipStatusEvidence": "Latest supplied membership notice; not an independent complete roster verification."
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "CarbonX",
@@ -33041,7 +33108,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Vladimir056",
@@ -33074,12 +33143,14 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Dogdeath",
       "cardId": "willy-dex-080",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -33107,7 +33178,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "Edschgar",
@@ -33198,7 +33271,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Darkym",
@@ -33382,7 +33457,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Lost soul",
@@ -33408,7 +33485,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Rogue Prince",
@@ -33434,7 +33513,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Watermellon",
@@ -33460,7 +33541,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Vamp1r1zum",
@@ -33486,12 +33569,14 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Alchenz",
       "cardId": "willy-dex-089",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -33512,7 +33597,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "Plates",
@@ -33538,12 +33625,14 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Kain",
       "cardId": "willy-dex-100",
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -33564,7 +33653,9 @@
           ]
         }
       ],
-      "membershipVerifiedOn": "2026-12-04"
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "RipAshura",
@@ -34066,7 +34157,7 @@
     {
       "name": "Murdock",
       "cardId": null,
-      "membershipStatus": "current",
+      "membershipStatus": "former",
       "periods": [
         {
           "joined": null,
@@ -34078,13 +34169,13 @@
           "sourceOrder": 1
         }
       ],
-      "membershipVerifiedOn": "2026-12-09",
-      "membershipStatusSource": "SMMO guild join notices supplied 2026-12-09",
-      "membershipStatusEvidence": "Latest supplied membership notice; not an independent complete roster verification."
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Not listed in complete roster; exact departure date and reason unknown."
     },
     {
       "name": "Leppely",
-      "cardId": null,
+      "cardId": "willy-dex-117",
       "membershipStatus": "current",
       "periods": [
         {
@@ -34097,13 +34188,13 @@
           "sourceOrder": 2
         }
       ],
-      "membershipVerifiedOn": "2026-12-09",
-      "membershipStatusSource": "SMMO guild join notices supplied 2026-12-09",
-      "membershipStatusEvidence": "Latest supplied membership notice; not an independent complete roster verification."
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     },
     {
       "name": "Kar Der Toff",
-      "cardId": null,
+      "cardId": "willy-dex-106",
       "membershipStatus": "current",
       "periods": [
         {
@@ -34116,9 +34207,144 @@
           "sourceOrder": 4
         }
       ],
-      "membershipVerifiedOn": "2026-12-09",
-      "membershipStatusSource": "SMMO guild join notices supplied 2026-12-09",
-      "membershipStatusEvidence": "Latest supplied membership notice; not an independent complete roster verification."
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "AstralToot",
+      "cardId": "willy-dex-104",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Exponius",
+      "cardId": "willy-dex-105",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Hawkeye",
+      "cardId": "willy-dex-108",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Flint the Pirate",
+      "cardId": "willy-dex-109",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "kriszt14NN",
+      "cardId": "willy-dex-110",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "TabanCT",
+      "cardId": "willy-dex-111",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "CarmensBest",
+      "cardId": "willy-dex-112",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "TynderELLA",
+      "cardId": "willy-dex-113",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Nathelius",
+      "cardId": "willy-dex-114",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Skyetifaeger",
+      "cardId": "willy-dex-115",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Ryvelt",
+      "cardId": "willy-dex-116",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "DaviMaruin",
+      "cardId": "willy-dex-118",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "WARUNG SARAPAN MAS ARYA",
+      "cardId": "willy-dex-119",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "Drews",
+      "cardId": "willy-dex-120",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
+    },
+    {
+      "name": "4Head",
+      "cardId": "willy-dex-121",
+      "membershipStatus": "current",
+      "periods": [],
+      "membershipVerifiedOn": "2026-12-27",
+      "membershipStatusSource": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+      "membershipStatusEvidence": "Listed in complete roster; no exact join or departure dates inferred."
     }
   ],
   "importMetadata": {
@@ -34253,8 +34479,8 @@
   ],
   "rosterSnapshot": {
     "source": "Complete SMMO roster supplied by Captain P Willy",
-    "observedOn": "2026-12-04",
-    "activeCount": 55,
+    "observedOn": "2026-12-27",
+    "activeCount": 54,
     "note": "Membership verified at capture. No exact join or departure dates inferred."
   }
 }

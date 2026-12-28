@@ -4,8 +4,8 @@
     "name": "Captain P Willy",
     "type": "[[ARG]] Guild Lead · Warrior · Founder",
     "image": null,
-    "level": 8007,
-    "date": "5 December 2026",
+    "level": 8338,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Founder of the Pirate Cove · Joined 15 April 2022",
     "guild": "ARG",
@@ -51,9 +51,13 @@
       {
         "date": "2026-12-05",
         "level": 8007
+      },
+      {
+        "date": "2026-12-27",
+        "level": 8338
       }
     ],
-    "last_active": "9 seconds ago",
+    "last_active": "6 seconds ago",
     "guild_join_history": [
       {
         "date": null,
@@ -65,19 +69,20 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "002",
     "name": "ThatsVeryCheese",
     "type": "[ARG] Co-Lead · Warrior",
     "image": null,
-    "level": 24713,
-    "date": "5 December 2026",
+    "level": 26398,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Cheese collector",
     "front_text": "Cheese collector · Joined 14 Mar 2021",
@@ -93,7 +98,7 @@
       "Co-Lead",
       "Warrior"
     ],
-    "last_active": "23 minutes ago",
+    "last_active": "1 minute ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -122,6 +127,10 @@
       {
         "date": "2026-12-05",
         "level": 24713
+      },
+      {
+        "date": "2026-12-27",
+        "level": 26398
       }
     ],
     "guild_join_history": [
@@ -135,19 +144,20 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "003",
     "name": "The Ghost of Willys Bird",
     "type": "[ARG] Co-Lead · Warrior",
     "image": null,
-    "level": 9532,
-    "date": "5 December 2026",
+    "level": 9555,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Dead bird",
     "front_text": "Ldmgb · Dead bird · PNN Reporter · Joined 29 Jan 2022",
@@ -194,9 +204,13 @@
       {
         "date": "2026-12-05",
         "level": 9532
+      },
+      {
+        "date": "2026-12-27",
+        "level": 9555
       }
     ],
-    "last_active": "2 hours ago",
+    "last_active": "2 days ago",
     "guild_join_history": [
       {
         "date": null,
@@ -208,19 +222,20 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "004",
     "name": "EvilSanta",
     "type": "[ARG] Member",
     "image": null,
-    "level": 1414,
-    "date": "4 December 2026",
+    "level": 1437,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -231,7 +246,7 @@
     "tags": [
       "Member"
     ],
-    "last_active": "2 weeks ago",
+    "last_active": "1 week ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -256,6 +271,10 @@
       {
         "date": "2026-12-04",
         "level": 1414
+      },
+      {
+        "date": "2026-12-27",
+        "level": 1437
       }
     ],
     "roles": [
@@ -280,12 +299,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-04",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-09",
-    "role_verified_on": "2026-12-04",
-    "role_source": "SMMO roster supplied 2026-12-04",
-    "membership_status_source": "SMMO guild join notices supplied 2026-12-09",
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
     "guild_removal_history": [
       {
         "date": null,
@@ -301,8 +320,8 @@
     "name": "Arrogaddu",
     "type": "[ARG] Officer · Warrior · Founder",
     "image": null,
-    "level": 4146,
-    "date": "5 December 2026",
+    "level": 4414,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Pirate Cove Founder",
     "front_text": "Pirate Cove Founder",
@@ -315,7 +334,7 @@
       "Warrior",
       "Founder"
     ],
-    "last_active": "13 hours ago",
+    "last_active": "7 hours ago",
     "roles": [
       "Officer",
       "Warrior",
@@ -349,6 +368,10 @@
       {
         "date": "2026-12-05",
         "level": 4146
+      },
+      {
+        "date": "2026-12-27",
+        "level": 4414
       }
     ],
     "guild_join_history": [
@@ -380,11 +403,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "006",
@@ -447,20 +471,21 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-05",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "007",
     "name": "Titant8",
     "type": "[ARG] Member",
     "image": null,
-    "level": 6343,
-    "date": "5 December 2026",
+    "level": 6473,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -471,7 +496,7 @@
     "tags": [
       "Member"
     ],
-    "last_active": "1 day ago",
+    "last_active": "17 hours ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -500,6 +525,10 @@
       {
         "date": "2026-12-05",
         "level": 6343
+      },
+      {
+        "date": "2026-12-27",
+        "level": 6473
       }
     ],
     "roles": [
@@ -516,19 +545,20 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "008",
     "name": "Sulfrum",
     "type": "[ARG] Member",
     "image": null,
-    "level": 19491,
-    "date": "5 December 2026",
+    "level": 20014,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -539,7 +569,7 @@
     "tags": [
       "Member"
     ],
-    "last_active": "1 day ago",
+    "last_active": "5 hours ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -568,6 +598,10 @@
       {
         "date": "2026-12-05",
         "level": 19491
+      },
+      {
+        "date": "2026-12-27",
+        "level": 20014
       }
     ],
     "roles": [
@@ -584,11 +618,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "009",
@@ -596,7 +631,7 @@
     "type": "[ARG] Member",
     "image": null,
     "level": 39502,
-    "date": "5 December 2026",
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -636,6 +671,10 @@
       {
         "date": "2026-12-05",
         "level": 39502
+      },
+      {
+        "date": "2026-12-27",
+        "level": 39502
       }
     ],
     "roles": [
@@ -652,11 +691,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "010",
@@ -664,7 +704,7 @@
     "type": "[ARG] Officer",
     "image": null,
     "level": 1739,
-    "date": "5 December 2026",
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -675,7 +715,7 @@
     "tags": [
       "Officer"
     ],
-    "last_active": "2 days ago",
+    "last_active": "3 weeks ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -704,6 +744,10 @@
       {
         "date": "2026-12-05",
         "level": 1739
+      },
+      {
+        "date": "2026-12-27",
+        "level": 1739
       }
     ],
     "roles": [
@@ -719,12 +763,13 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05"
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "011",
@@ -895,20 +940,21 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-05",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "014",
     "name": "C H I M C K E N",
     "type": "[ARG] Officer",
     "image": null,
-    "level": 65957,
-    "date": "5 December 2026",
+    "level": 66109,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -919,7 +965,7 @@
     "tags": [
       "Officer"
     ],
-    "last_active": "21 hours ago",
+    "last_active": "3 days ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -948,6 +994,10 @@
       {
         "date": "2026-12-05",
         "level": 65957
+      },
+      {
+        "date": "2026-12-27",
+        "level": 66109
       }
     ],
     "roles": [
@@ -964,19 +1014,20 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "015",
     "name": "Roronoa Zoro",
     "type": "[ARG] Warrior",
     "image": null,
-    "level": 5524,
-    "date": "5 December 2026",
+    "level": 6007,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -987,7 +1038,7 @@
     "tags": [
       "Warrior"
     ],
-    "last_active": "10 hours ago",
+    "last_active": "7 hours ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -1016,6 +1067,10 @@
       {
         "date": "2026-12-05",
         "level": 5524
+      },
+      {
+        "date": "2026-12-27",
+        "level": 6007
       }
     ],
     "roles": [
@@ -1032,11 +1087,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "016",
@@ -1118,8 +1174,8 @@
     "name": "Tyxx113",
     "type": "[ARG] Member",
     "image": null,
-    "level": 913,
-    "date": "14 November 2026",
+    "level": 956,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -1130,7 +1186,7 @@
     "tags": [
       "Member"
     ],
-    "last_active": "3 days ago",
+    "last_active": "13 hours ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -1147,6 +1203,10 @@
       {
         "date": "2026-11-14",
         "level": 913
+      },
+      {
+        "date": "2026-12-27",
+        "level": 956
       }
     ],
     "roles": [
@@ -1162,10 +1222,13 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": false,
-    "member_roster_verified_on": "2026-11-14",
-    "membership_status": "former",
-    "membership_status_verified_on": "2026-12-03"
+    "active_member": true,
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "018",
@@ -1244,10 +1307,10 @@
   {
     "number": "019",
     "name": "Lilith",
-    "type": "[ARG] Officer · Warrior",
+    "type": "[ARG] Officer",
     "image": null,
-    "level": 32014,
-    "date": "5 December 2026",
+    "level": 32881,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -1256,10 +1319,9 @@
     "smmo_joined": "???",
     "card_id": "willy-dex-019",
     "tags": [
-      "Officer",
-      "Warrior"
+      "Officer"
     ],
-    "last_active": "3 hours ago",
+    "last_active": "1 hour ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -1288,11 +1350,14 @@
       {
         "date": "2026-12-05",
         "level": 32014
+      },
+      {
+        "date": "2026-12-27",
+        "level": 32881
       }
     ],
     "roles": [
-      "Officer",
-      "Warrior"
+      "Officer"
     ],
     "guild_join_history": [
       {
@@ -1305,11 +1370,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "020",
@@ -1426,20 +1492,21 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-05",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "022",
     "name": "Roxyhoxy",
     "type": "[ARG] Member",
     "image": null,
-    "level": 2209,
-    "date": "5 December 2026",
+    "level": 2218,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -1450,7 +1517,7 @@
     "tags": [
       "Member"
     ],
-    "last_active": "12 hours ago",
+    "last_active": "2 weeks ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -1479,6 +1546,10 @@
       {
         "date": "2026-12-05",
         "level": 2209
+      },
+      {
+        "date": "2026-12-27",
+        "level": 2218
       }
     ],
     "roles": [
@@ -1495,11 +1566,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "023",
@@ -1693,8 +1765,8 @@
     "name": "Mortician Of Graveyard Islands",
     "type": "[ARG] Officer · Warrior",
     "image": null,
-    "level": 4671,
-    "date": "5 December 2026",
+    "level": 4892,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -1706,7 +1778,7 @@
       "Officer",
       "Warrior"
     ],
-    "last_active": "4 hours ago",
+    "last_active": "2 days ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -1735,6 +1807,10 @@
       {
         "date": "2026-12-05",
         "level": 4671
+      },
+      {
+        "date": "2026-12-27",
+        "level": 4892
       }
     ],
     "roles": [
@@ -1786,11 +1862,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "027",
@@ -1890,7 +1967,7 @@
     "type": "[ARG] Member · Founder",
     "image": null,
     "level": 13258,
-    "date": "5 December 2026",
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Pirate Cove Founder",
     "front_text": "Pirate Cove Founder",
@@ -1902,7 +1979,7 @@
       "Member",
       "Founder"
     ],
-    "last_active": "1 week ago",
+    "last_active": "1 month ago",
     "roles": [
       "Member",
       "Founder"
@@ -1934,6 +2011,10 @@
       },
       {
         "date": "2026-12-05",
+        "level": 13258
+      },
+      {
+        "date": "2026-12-27",
         "level": 13258
       }
     ],
@@ -1982,19 +2063,20 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "029",
     "name": "Catmaster81",
     "type": "[ARG] Co-Lead · Warrior · Founder",
     "image": null,
-    "level": 7588,
-    "date": "5 December 2026",
+    "level": 7610,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Pirate Cove Founder",
     "front_text": "Pirate Cove Founder",
@@ -2007,7 +2089,7 @@
       "Warrior",
       "Founder"
     ],
-    "last_active": "21 hours ago",
+    "last_active": "2 weeks ago",
     "roles": [
       "Co-Lead",
       "Warrior",
@@ -2041,6 +2123,10 @@
       {
         "date": "2026-12-05",
         "level": 7588
+      },
+      {
+        "date": "2026-12-27",
+        "level": 7610
       }
     ],
     "guild_join_history": [
@@ -2072,11 +2158,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "030",
@@ -2551,8 +2638,8 @@
     "name": "RyderRocketship",
     "type": "[ARG] Co-Lead · Warrior · Founder",
     "image": null,
-    "level": 8842,
-    "date": "5 December 2026",
+    "level": 9112,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Pirate Cove Founder",
     "front_text": "Pirate Cove Founder",
@@ -2565,7 +2652,7 @@
       "Warrior",
       "Founder"
     ],
-    "last_active": "1 day ago",
+    "last_active": "4 days ago",
     "roles": [
       "Co-Lead",
       "Warrior",
@@ -2599,6 +2686,10 @@
       {
         "date": "2026-12-05",
         "level": 8842
+      },
+      {
+        "date": "2026-12-27",
+        "level": 9112
       }
     ],
     "guild_join_history": [
@@ -2630,11 +2721,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "039",
@@ -2808,8 +2900,8 @@
     "name": "Luna I The crazy cannoneer",
     "type": "[ARG] Co-Lead · Warrior · Founder",
     "image": null,
-    "level": 12251,
-    "date": "5 December 2026",
+    "level": 12352,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "Pirate Cove Founder",
     "front_text": "Pirate Cove Founder",
@@ -2822,7 +2914,7 @@
       "Warrior",
       "Founder"
     ],
-    "last_active": "19 hours ago",
+    "last_active": "2 weeks ago",
     "roles": [
       "Co-Lead",
       "Warrior",
@@ -2856,6 +2948,10 @@
       {
         "date": "2026-12-05",
         "level": 12251
+      },
+      {
+        "date": "2026-12-27",
+        "level": 12352
       }
     ],
     "guild_join_history": [
@@ -2879,11 +2975,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "043",
@@ -3076,8 +3173,8 @@
     "name": "OtherEnergy",
     "type": "[ARG] Member",
     "image": null,
-    "level": 5871,
-    "date": "5 December 2026",
+    "level": 5923,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -3088,7 +3185,7 @@
     "tags": [
       "Member"
     ],
-    "last_active": "3 hours ago",
+    "last_active": "5 days ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -3117,6 +3214,10 @@
       {
         "date": "2026-12-05",
         "level": 5871
+      },
+      {
+        "date": "2026-12-27",
+        "level": 5923
       }
     ],
     "roles": [
@@ -3133,11 +3234,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "048",
@@ -3199,7 +3301,7 @@
     "type": "[ARG] Officer · Warrior",
     "image": null,
     "level": 27513,
-    "date": "5 December 2026",
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -3211,7 +3313,7 @@
       "Officer",
       "Warrior"
     ],
-    "last_active": "2 weeks ago",
+    "last_active": "1 month ago",
     "level_snapshots": [
       {
         "date": "2026-10-20",
@@ -3240,6 +3342,10 @@
       {
         "date": "2026-12-05",
         "level": 27513
+      },
+      {
+        "date": "2026-12-27",
+        "level": 27513
       }
     ],
     "roles": [
@@ -3257,11 +3363,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "050",
@@ -4482,12 +4589,13 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-05",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "070",
@@ -4595,8 +4703,8 @@
     "type": "[ARG] Warrior",
     "image": null,
     "card_id": "willy-dex-072",
-    "level": 12481,
-    "date": "5 December 2026",
+    "level": 12498,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -4633,6 +4741,10 @@
       {
         "date": "2026-12-05",
         "level": 12481
+      },
+      {
+        "date": "2026-12-27",
+        "level": 12498
       }
     ],
     "last_active": "2 weeks ago",
@@ -4665,11 +4777,12 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "073",
@@ -4732,10 +4845,11 @@
     ],
     "role_verified_on": "2026-12-05",
     "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-05",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05"
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "074",
@@ -4900,8 +5014,8 @@
     "type": "[ARG] Officer · Warrior",
     "image": null,
     "card_id": "willy-dex-077",
-    "level": 219067,
-    "date": "5 December 2026",
+    "level": 219149,
+    "date": "27 December 2026",
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -4936,6 +5050,10 @@
       {
         "date": "2026-12-05",
         "level": 219067
+      },
+      {
+        "date": "2026-12-27",
+        "level": 219149
       }
     ],
     "guild_join_history": [
@@ -4949,12 +5067,13 @@
       }
     ],
     "active_member": true,
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "1 week ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "2 weeks ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "078",
@@ -5008,12 +5127,13 @@
         "source": "SMMO join notification pasted 2026-10-29"
       }
     ],
-    "active_member": true,
+    "active_member": false,
     "member_roster_verified_on": "2026-12-05",
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST"
+    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "079",
@@ -5044,11 +5164,15 @@
       {
         "date": "2026-12-05",
         "level": 760
+      },
+      {
+        "date": "2026-12-27",
+        "level": 760
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "level": 760,
-    "date": "5 December 2026",
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
       "Member"
@@ -5057,10 +5181,11 @@
       "Member"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "23 hours ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "2 weeks ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "080",
@@ -5068,7 +5193,7 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-080",
-    "active_member": true,
+    "active_member": false,
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -5103,16 +5228,17 @@
     "tags": [
       "Member"
     ],
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
     "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "1 hour ago"
+    "last_active": "1 hour ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "081",
     "name": "Ra I Cursed God of the Sun",
-    "type": "[ARG] Warrior",
+    "type": "[ARG] Officer",
     "image": null,
     "card_id": "willy-dex-081",
     "active_member": true,
@@ -5138,23 +5264,28 @@
       {
         "date": "2026-12-05",
         "level": 60024
+      },
+      {
+        "date": "2026-12-27",
+        "level": 60256
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
-    "level": 60024,
-    "date": "5 December 2026",
+    "member_roster_verified_on": "2026-12-27",
+    "level": 60256,
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
-      "Warrior"
+      "Officer"
     ],
     "tags": [
-      "Warrior"
+      "Officer"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "1 day ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "2 days ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "082",
@@ -5185,11 +5316,15 @@
       {
         "date": "2026-12-05",
         "level": 503
+      },
+      {
+        "date": "2026-12-27",
+        "level": 596
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
-    "level": 503,
-    "date": "5 December 2026",
+    "member_roster_verified_on": "2026-12-27",
+    "level": 596,
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
       "Member"
@@ -5198,10 +5333,11 @@
       "Member"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "6 seconds ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "2 weeks ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "083",
@@ -5317,11 +5453,15 @@
       {
         "date": "2026-12-05",
         "level": 309
+      },
+      {
+        "date": "2026-12-27",
+        "level": 2160
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
-    "level": 309,
-    "date": "5 December 2026",
+    "member_roster_verified_on": "2026-12-27",
+    "level": 2160,
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
       "Officer",
@@ -5332,15 +5472,16 @@
       "Warrior"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "46 minutes ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "32 seconds ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "086",
     "name": "MEGALOW",
-    "type": "[ARG] Warrior",
+    "type": "[ARG] Officer · Warrior",
     "image": null,
     "card_id": "willy-dex-086",
     "active_member": true,
@@ -5366,23 +5507,30 @@
       {
         "date": "2026-12-05",
         "level": 21467
+      },
+      {
+        "date": "2026-12-27",
+        "level": 23364
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
-    "level": 21467,
-    "date": "5 December 2026",
+    "member_roster_verified_on": "2026-12-27",
+    "level": 23364,
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
+      "Officer",
       "Warrior"
     ],
     "tags": [
+      "Officer",
       "Warrior"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "4 seconds ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "1 week ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "087",
@@ -5413,11 +5561,15 @@
       {
         "date": "2026-12-05",
         "level": 20652
+      },
+      {
+        "date": "2026-12-27",
+        "level": 21345
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
-    "level": 20652,
-    "date": "5 December 2026",
+    "member_roster_verified_on": "2026-12-27",
+    "level": 21345,
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
       "Member"
@@ -5426,10 +5578,11 @@
       "Member"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "36 minutes ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "4 hours ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "088",
@@ -5457,11 +5610,15 @@
       {
         "date": "2026-11-14",
         "level": 547
+      },
+      {
+        "date": "2026-12-27",
+        "level": 3565
       }
     ],
-    "member_roster_verified_on": "2026-11-14",
-    "level": 547,
-    "date": "14 November 2026",
+    "member_roster_verified_on": "2026-12-27",
+    "level": 3565,
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
       "Member"
@@ -5470,8 +5627,11 @@
       "Member"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-09",
-    "membership_status_source": "SMMO guild join notices supplied 2026-12-09"
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "3 hours ago",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "089",
@@ -5479,7 +5639,7 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-089",
-    "active_member": true,
+    "active_member": false,
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -5514,11 +5674,12 @@
     "tags": [
       "Member"
     ],
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
     "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "11 hours ago"
+    "last_active": "11 hours ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "090",
@@ -5549,11 +5710,15 @@
       {
         "date": "2026-12-05",
         "level": 499
+      },
+      {
+        "date": "2026-12-27",
+        "level": 499
       }
     ],
-    "member_roster_verified_on": "2026-12-05",
+    "member_roster_verified_on": "2026-12-27",
     "level": 499,
-    "date": "5 December 2026",
+    "date": "27 December 2026",
     "guild": "ARG",
     "roles": [
       "Member"
@@ -5562,10 +5727,11 @@
       "Member"
     ],
     "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "2 days ago"
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "3 weeks ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "091",
@@ -5658,7 +5824,7 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-093",
-    "active_member": true,
+    "active_member": false,
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -5693,11 +5859,12 @@
     "tags": [
       "Member"
     ],
-    "membership_status": "current",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status": "former",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
     "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "1 week ago"
+    "last_active": "1 week ago",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "094",
@@ -5744,8 +5911,8 @@
     "back_text": "",
     "smmo_joined": null,
     "guild_join_history": [],
-    "level": 2698,
-    "date": "5 December 2026",
+    "level": 3930,
+    "date": "27 December 2026",
     "guild": "ARG",
     "tags": [
       "Warrior"
@@ -5754,11 +5921,11 @@
       "Warrior"
     ],
     "membership_status": "current",
-    "member_roster_verified_on": "2026-12-05",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "10 seconds ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "2 hours ago",
     "level_snapshots": [
       {
         "date": "2026-12-03",
@@ -5771,13 +5938,18 @@
       {
         "date": "2026-12-05",
         "level": 2698
+      },
+      {
+        "date": "2026-12-27",
+        "level": 3930
       }
-    ]
+    ],
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "096",
     "name": "Lost soul",
-    "type": "[ARG] Warrior",
+    "type": "[ARG] Officer · Warrior",
     "image": null,
     "card_id": "willy-dex-096",
     "active_member": true,
@@ -5787,21 +5959,23 @@
     "back_text": "",
     "smmo_joined": null,
     "guild_join_history": [],
-    "level": 4480,
-    "date": "5 December 2026",
+    "level": 6213,
+    "date": "27 December 2026",
     "guild": "ARG",
     "tags": [
+      "Officer",
       "Warrior"
     ],
     "roles": [
+      "Officer",
       "Warrior"
     ],
     "membership_status": "current",
-    "member_roster_verified_on": "2026-12-05",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "2 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "3 hours ago",
     "level_snapshots": [
       {
         "date": "2026-12-03",
@@ -5814,8 +5988,13 @@
       {
         "date": "2026-12-05",
         "level": 4480
+      },
+      {
+        "date": "2026-12-27",
+        "level": 6213
       }
-    ]
+    ],
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "097",
@@ -5830,8 +6009,8 @@
     "back_text": "",
     "smmo_joined": null,
     "guild_join_history": [],
-    "level": 53720,
-    "date": "5 December 2026",
+    "level": 57738,
+    "date": "27 December 2026",
     "guild": "ARG",
     "tags": [
       "Officer",
@@ -5842,11 +6021,11 @@
       "Warrior"
     ],
     "membership_status": "current",
-    "member_roster_verified_on": "2026-12-05",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "12 minutes ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "2 seconds ago",
     "level_snapshots": [
       {
         "date": "2026-12-03",
@@ -5859,13 +6038,18 @@
       {
         "date": "2026-12-05",
         "level": 53720
+      },
+      {
+        "date": "2026-12-27",
+        "level": 57738
       }
-    ]
+    ],
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "098",
     "name": "Watermellon",
-    "type": "[ARG] Warrior",
+    "type": "[ARG] Author · Warrior",
     "image": null,
     "card_id": "willy-dex-098",
     "active_member": true,
@@ -5875,21 +6059,23 @@
     "back_text": "",
     "smmo_joined": null,
     "guild_join_history": [],
-    "level": 9400,
-    "date": "5 December 2026",
+    "level": 11267,
+    "date": "27 December 2026",
     "guild": "ARG",
     "tags": [
+      "Author",
       "Warrior"
     ],
     "roles": [
+      "Author",
       "Warrior"
     ],
     "membership_status": "current",
-    "member_roster_verified_on": "2026-12-05",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "5 seconds ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "13 hours ago",
     "level_snapshots": [
       {
         "date": "2026-12-03",
@@ -5902,8 +6088,13 @@
       {
         "date": "2026-12-05",
         "level": 9400
+      },
+      {
+        "date": "2026-12-27",
+        "level": 11267
       }
-    ]
+    ],
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "099",
@@ -5918,8 +6109,8 @@
     "back_text": "",
     "smmo_joined": null,
     "guild_join_history": [],
-    "level": 55425,
-    "date": "5 December 2026",
+    "level": 57117,
+    "date": "27 December 2026",
     "guild": "ARG",
     "tags": [
       "Officer",
@@ -5930,11 +6121,11 @@
       "Warrior"
     ],
     "membership_status": "current",
-    "member_roster_verified_on": "2026-12-05",
-    "membership_status_verified_on": "2026-12-05",
-    "role_verified_on": "2026-12-05",
-    "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
-    "last_active": "51 minutes ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status_verified_on": "2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "last_active": "1 hour ago",
     "level_snapshots": [
       {
         "date": "2026-12-03",
@@ -5947,8 +6138,13 @@
       {
         "date": "2026-12-05",
         "level": 55425
+      },
+      {
+        "date": "2026-12-27",
+        "level": 57117
       }
-    ]
+    ],
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   },
   {
     "number": "100",
@@ -5956,7 +6152,7 @@
     "type": "[ARG] Member",
     "image": null,
     "card_id": "willy-dex-100",
-    "active_member": true,
+    "active_member": false,
     "portrait": null,
     "description": "???",
     "front_text": "???",
@@ -5972,9 +6168,9 @@
     "roles": [
       "Member"
     ],
-    "membership_status": "current",
+    "membership_status": "former",
     "member_roster_verified_on": "2026-12-05",
-    "membership_status_verified_on": "2026-12-05",
+    "membership_status_verified_on": "2026-12-27",
     "role_verified_on": "2026-12-05",
     "role_source": "SMMO roster supplied 2026-12-05 13:48 PST",
     "last_active": "3 days ago",
@@ -5991,7 +6187,8 @@
         "date": "2026-12-05",
         "level": 243
       }
-    ]
+    ],
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27 (not present; no departure event inferred)"
   },
   {
     "number": "101",
@@ -6139,5 +6336,653 @@
         "source": "SMMO guild removal notices supplied 2026-12-09"
       }
     ]
+  },
+  {
+    "number": "104",
+    "name": "AstralToot",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-104",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 9153
+      }
+    ],
+    "level": 9153,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "16 minutes ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "105",
+    "name": "Exponius",
+    "type": "[ARG] Warrior",
+    "image": null,
+    "card_id": "willy-dex-105",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 9989
+      }
+    ],
+    "level": 9989,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Warrior"
+    ],
+    "tags": [
+      "Warrior"
+    ],
+    "last_active": "29 minutes ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "106",
+    "name": "Kar Der Toff",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-106",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 1462
+      }
+    ],
+    "level": 1462,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "32 minutes ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "107",
+    "name": "gimbly beans",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-107",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 2213
+      }
+    ],
+    "level": 2213,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "2 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "108",
+    "name": "Hawkeye",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-108",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 2722
+      }
+    ],
+    "level": 2722,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "2 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "109",
+    "name": "Flint the Pirate",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-109",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 2308
+      }
+    ],
+    "level": 2308,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "3 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "110",
+    "name": "kriszt14NN",
+    "type": "[ARG] Warrior",
+    "image": null,
+    "card_id": "willy-dex-110",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 8631
+      }
+    ],
+    "level": 8631,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Warrior"
+    ],
+    "tags": [
+      "Warrior"
+    ],
+    "last_active": "3 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "111",
+    "name": "TabanCT",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-111",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 111
+      }
+    ],
+    "level": 111,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "7 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "112",
+    "name": "CarmensBest",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-112",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 457
+      }
+    ],
+    "level": 457,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "7 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "113",
+    "name": "TynderELLA",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-113",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 11201
+      }
+    ],
+    "level": 11201,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "12 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "114",
+    "name": "Nathelius",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-114",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 11157
+      }
+    ],
+    "level": 11157,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "17 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "115",
+    "name": "Skyetifaeger",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-115",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 35448
+      }
+    ],
+    "level": 35448,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "20 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "116",
+    "name": "Ryvelt",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-116",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 3439
+      }
+    ],
+    "level": 3439,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "22 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "117",
+    "name": "Leppely",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-117",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 20177
+      }
+    ],
+    "level": 20177,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "23 hours ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "118",
+    "name": "DaviMaruin",
+    "type": "[ARG] Warrior",
+    "image": null,
+    "card_id": "willy-dex-118",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 1534
+      }
+    ],
+    "level": 1534,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Warrior"
+    ],
+    "tags": [
+      "Warrior"
+    ],
+    "last_active": "1 day ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "119",
+    "name": "WARUNG SARAPAN MAS ARYA",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-119",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 1050
+      }
+    ],
+    "level": 1050,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "5 days ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "120",
+    "name": "Drews",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-120",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 2144
+      }
+    ],
+    "level": 2144,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "6 days ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
+  },
+  {
+    "number": "121",
+    "name": "4Head",
+    "type": "[ARG] Member",
+    "image": null,
+    "card_id": "willy-dex-121",
+    "active_member": true,
+    "portrait": null,
+    "description": "???",
+    "front_text": "???",
+    "back_text": "",
+    "smmo_joined": null,
+    "guild_join_history": [],
+    "level_snapshots": [
+      {
+        "date": "2026-12-27",
+        "level": 1621
+      }
+    ],
+    "level": 1621,
+    "date": "27 December 2026",
+    "guild": "ARG",
+    "roles": [
+      "Member"
+    ],
+    "tags": [
+      "Member"
+    ],
+    "last_active": "1 week ago",
+    "member_roster_verified_on": "2026-12-27",
+    "membership_status": "current",
+    "membership_status_verified_on": "2026-12-27",
+    "membership_status_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27",
+    "role_verified_on": "2026-12-27",
+    "role_source": "Complete SMMO roster supplied by Captain P Willy on 2026-12-27"
   }
 ]
